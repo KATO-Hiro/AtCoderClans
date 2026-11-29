@@ -218,6 +218,15 @@
 
 === "ライブラリ・スニペット"
 
+    2026-11-29
+
+    - 「[ライブラリチェッカー](libraries/library_checker)」ページ
+        - [Local Judge](https://hiromi-ayase.github.io/local-judge/)
+
+    <div align="center">
+      <img loading="lazy" src="images/library/local_judge.png" alt="local judge">
+    </div>
+
     2026-11-17
 
     - 「[C++](libraries/cpp)」ページ

@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-11-29
+
+- [#13080](https://github.com/KATO-Hiro/AtCoderClans/pull/13080) - 「[Libraries and Snippets](../../libraries)」の「[ライブラリチェッカー](../../libraries/library_checker)」ページに、以下のWebサービスを追加。
+    - [Local Judge](https://hiromi-ayase.github.io/local-judge/)
+
 ### 2026-11-28
 
 - [#13076](https://github.com/KATO-Hiro/AtCoderClans/pull/13076) - 「[Milestones](../../milestones/cyan)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
