@@ -9,5 +9,11 @@ title: ライブラリチェッカー
     <img loading = "lazy" src="../../images/library/library_checker.png" alt="library checker">
   </div>
 
+- [Local Judge](https://hiromi-ayase.github.io/local-judge/) - ライブラリの動作確認ができるブラウザジャッジシステム。2026年11月時点で、C++17（Clang）・Rust・Java・Python に対応。
+
+  <div align="center">
+    <img loading="lazy" src="../../images/library/local_judge.png" alt="local_judge">
+  </div>
+
 - [competitive-verifier](https://github.com/competitive-verifier/competitive-verifier) - ![GitHub stars](https://img.shields.io/github/stars/competitive-verifier/competitive-verifier?style=plastic) - 既出の典型的な問題を活用して、ライブラリのテストを自動化するツール。また、ライブラリのドキュメント生成や[Online Judge Verification Helper](https://github.com/online-judge-tools/verification-helper)からの移行コマンドなどもサポートされている。
 - [libtest](https://github.com/pachicobue/libtest) ![GitHub Repo stars](https://img.shields.io/github/stars/pachicobue/libtest?style=plastic) - C++ライブラリのテストのために使う問題集。CIでの利用を想定しており、入出力の自動生成と自動テストを行うことができる。
