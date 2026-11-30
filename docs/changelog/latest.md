@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-11-30
+
+- [#13083](https://github.com/KATO-Hiro/AtCoderClans/pull/13083) - 「[Articles, Blogs, Books and Videos](../../media)」の「[コンテストに関する統計情報を見る](../../articles/view_scores)」ページに、以下のポストを追加。
+    - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年11月30日時点)](https://x.com/atcoder/status/2127222596186120332)
+
 ### 2026-11-29
 
 - [#13080](https://github.com/KATO-Hiro/AtCoderClans/pull/13080) - 「[Libraries and Snippets](../../libraries)」の「[ライブラリチェッカー](../../libraries/library_checker)」ページに、以下のWebサービスを追加。
