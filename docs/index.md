@@ -164,6 +164,11 @@
 
 === "記事"
 
+    2026-11-30
+
+    - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
+        - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年11月30日時点)](https://x.com/atcoder/status/2127222596186120332)
+
     2026-11-25
 
     - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
