@@ -221,6 +221,13 @@
     - 「[書籍](books)」ページ
         - [けいぷろ！](https://kakuyomu.jp/works/2912051603150496743)
 
+=== "動画"
+
+    2026-12-01
+
+    - 「[YouTube - チャンネル](youtube/channel)」ページ
+        - [ゆづねこ](https://www.youtube.com/@YuzunekoV/streams)
+
 === "ライブラリ・スニペット"
 
     2026-11-29

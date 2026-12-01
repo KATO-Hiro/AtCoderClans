@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-01
+
+- [#13088](https://github.com/KATO-Hiro/AtCoderClans/pull/13088) - 「[Articles, Blogs, Books and Videos](../../media)」の「[YouTube - チャンネル](../../youtube/channel)」ページに、以下のチャンネルを追加。
+    - [ゆづねこ](https://www.youtube.com/@YuzunekoV/streams)
+
 ### 2026-11-30
 
 - [#13083](https://github.com/KATO-Hiro/AtCoderClans/pull/13083) - 「[Articles, Blogs, Books and Videos](../../media)」の「[コンテストに関する統計情報を見る](../../articles/view_scores)」ページに、以下のポストを追加。
