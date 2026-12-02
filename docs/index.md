@@ -164,6 +164,11 @@
 
 === "記事"
 
+    2026-12-02
+
+    - 「[部活・サークル・同好会・オンサイトイベントに参加する](articles/club_activities)」ページ
+        - [OECUプログラミングサークル](https://x.com/oecuprogramming)
+
     2026-11-30
 
     - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
