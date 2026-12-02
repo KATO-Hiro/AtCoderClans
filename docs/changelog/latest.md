@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-02
+
+- [#13095](https://github.com/KATO-Hiro/AtCoderClans/pull/13095) - 「[Articles, Blogs, Books and Videos](../../media)」の「[部活・サークル・同好会・オンサイトイベントに参加する](../../articles/club_activities)」ページに、以下のXアカウントを追加。
+    - [OECUプログラミングサークル](https://x.com/oecuprogramming)
+
 ### 2026-12-01
 
 - [#13088](https://github.com/KATO-Hiro/AtCoderClans/pull/13088) - 「[Articles, Blogs, Books and Videos](../../media)」の「[YouTube - チャンネル](../../youtube/channel)」ページに、以下のチャンネルを追加。
