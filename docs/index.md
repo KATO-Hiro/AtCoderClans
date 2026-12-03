@@ -267,6 +267,11 @@
 
     色変記事とは、コンテストの参加者が所定のレーティングに到達した喜びをつづった記事(動画も含む)のことです。
 
+    2026-12-03
+
+    - 「[レーティング1600〜1999(青色)](milestones/blue)」ページ
+        - [primesosu](https://atcoder.jp/users/primesosu)さん - [初心者が青コーダーになるまで](https://primesosu.hatenablog.com/entry/atcoder-blue-2026)
+
     2026-11-28
 
     - 「[レーティング1200〜1599(水色)](milestones/cyan)」ページ

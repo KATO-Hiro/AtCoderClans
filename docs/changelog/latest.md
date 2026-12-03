@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-03
+
+- [#13098](https://github.com/KATO-Hiro/AtCoderClans/pull/13098) - 「[Milestones](../../milestones/blue)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
+    - レーティング1600から1999まで(青色)に[primesosu](https://atcoder.jp/users/primesosu)さんの[記事](https://primesosu.hatenablog.com/entry/atcoder-blue-2026)を追加。
+
 ### 2026-12-02
 
 - [#13095](https://github.com/KATO-Hiro/AtCoderClans/pull/13095) - 「[Articles, Blogs, Books and Videos](../../media)」の「[部活・サークル・同好会・オンサイトイベントに参加する](../../articles/club_activities)」ページに、以下のXアカウントを追加。
