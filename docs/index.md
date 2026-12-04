@@ -123,6 +123,15 @@
 
 === "Webアプリ・Webサイト"
 
+    2026-12-04
+
+    - 「[コンテストに関する統計情報](web_app/statistics)」ページ
+        - [AtCoder Journey](https://atcoder-journey.manabeai.com)
+
+    <div align="center">
+      <img loading="lazy" src="images/web_app/atcoder_journey.png" alt="atcoder journey">
+    </div>
+
     2026-11-20
 
     - 「[問題を解く](web_app/solve_problems)」ページ

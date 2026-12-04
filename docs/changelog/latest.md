@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-04
+
+- [#13105](https://github.com/KATO-Hiro/AtCoderClans/pull/13105) - 「[Web apps and sites](../../web_app)」の「[コンテストに関する統計情報](../../web_app/statistics)」ページに、以下のWebサービスを追加。
+    - [AtCoder Journey](https://atcoder-journey.manabeai.com)
+
 ### 2026-12-03
 
 - [#13098](https://github.com/KATO-Hiro/AtCoderClans/pull/13098) - 「[Milestones](../../milestones/blue)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
