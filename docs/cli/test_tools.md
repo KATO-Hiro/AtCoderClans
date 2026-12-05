@@ -50,6 +50,12 @@ title: ソースコードにバグがないか確認
       <img loading = "lazy" src="../../images/cli/cpg.gif" alt="Competitive Programming CLI (cpg) のデモ">
     </div>
 
+- [hina-kura49/acrun](https://hina-kura49.github.io/acrun/) ![GitHub stars](https://img.shields.io/github/stars/hina-kura49/acrun?style=plastic) - サンプルケースのダウンロード、テスト、提出（ユーザがソースコードをコピー・ペーストで実行）ができる。Neovim からも利用可能。
+
+    <div align="center">
+      <img loading = "lazy" src="../../images/cli/acrun.gif" alt="acrun">
+    </div>
+
 - [Online Judge API Client](https://github.com/online-judge-tools/api-client) ![GitHub stars](https://img.shields.io/github/stars/online-judge-tools/api-client?style=plastic) - 後述する[Online Judge Tools](https://github.com/online-judge-tools/oj)における`oj` commandのbackendライブラリとして使われている。サンプルケースやコンテスト情報などを出力できる。
 - [Online Judge Tools](https://github.com/online-judge-tools/oj) ![GitHub stars](https://img.shields.io/github/stars/online-judge-tools/oj?style=plastic) - サンプルケースのダウンロード、テスト、提出ができる。
     - [WSL への online-judge-tools (oj) 導入メモ 2025年5月時点](https://qiita.com/hamamu/items/243e2d82fe6316fef6c3) - Windows Subsystem for Linux (WSL)で利用するときに、筆者が遭遇したエラーとトラブルシューティングがまとめられている。
