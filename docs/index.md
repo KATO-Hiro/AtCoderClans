@@ -123,6 +123,15 @@
 
 === "Webアプリ・Webサイト"
 
+    2026-12-05
+
+    - 「[問題を解く](web_app/solve_problems)」ページ
+        - [NoviSteps Grade Filter](https://greasyfork.org/ja/scripts/608897-novisteps-grade-filter)
+
+    <div align="center">
+      <img loading="lazy" src="images/userscript/novisteps_grade_filter.png" alt="novisteps grade filter">
+    </div>
+
     2026-12-04
 
     - 「[コンテストに関する統計情報](web_app/statistics)」ページ
@@ -152,6 +161,15 @@
         - [Procon Notification](https://x.com/procon_notify)
 
 === "ユーザスクリプト"
+
+    2026-12-05
+
+    - 「[問題を解く](user_scripts/solve_problems)」ページ
+        - [NoviSteps Grade Filter](https://greasyfork.org/ja/scripts/608897-novisteps-grade-filter)
+
+    <div align="center">
+      <img loading="lazy" src="images/userscript/novisteps_grade_filter.png" alt="novisteps grade filter">
+    </div>
 
     2026-11-26
 

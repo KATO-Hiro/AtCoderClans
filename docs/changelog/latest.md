@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-05
+
+- [#13109](https://github.com/KATO-Hiro/AtCoderClans/pull/13109) - 「[Web apps and sites](../../web_app)」の「[問題を解く](../../web_app/solve_problems)」ページと「[Scripts](../../scripts)」の「[問題を解く](../../user_scripts/solve_problems)」ページに、以下のユーザスクリプトを追加。
+    - [NoviSteps Grade Filter](https://greasyfork.org/ja/scripts/608897-novisteps-grade-filter)
+
 ### 2026-12-04
 
 - [#13105](https://github.com/KATO-Hiro/AtCoderClans/pull/13105) - 「[Web apps and sites](../../web_app)」の「[コンテストに関する統計情報](../../web_app/statistics)」ページに、以下のWebサービスを追加。
