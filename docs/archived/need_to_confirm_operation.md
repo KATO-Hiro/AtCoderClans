@@ -28,6 +28,12 @@ title: 追加の動作確認が必要
       <img loading = "lazy" src="../../images/web_app/atcoder_review.png" alt="atcoder review">
     </div>
 
+- [Next-AC](https://next-ac-peach.vercel.app/) - AtCoder Beginner Contest (通称、ABC) の A 〜 C 問題に絞った進捗管理ダッシュボード。回答状況が自動的に更新され、次に解くべき問題をすぐに見つけられる。AtCoder ID を入力するだけで利用可能。
+
+    <div align="center">
+      <img loading="lazy" src="../../images/web_app/next-ac.png" alt="next ac">
+    </div>
+
 ### コンテストの成績を見る
 
 - AtCoder Twitter Profile Updater - レーティングの推移と最新の値をTwitterのプロフィール欄に自動で追加・更新できる。また、アプリおよびその構成技術に関する[解説記事](https://qiita.com/makutamoto/items/f9761dcf8dbe4d43d2b1)も公開されている。
