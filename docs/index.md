@@ -163,6 +163,11 @@
 
 === "記事"
 
+    2026-12-06
+
+    - 「[部活・サークル・同好会・オンサイトイベントに参加する](articles/club_activities)」ページ
+        - [Do'er](https://x.com/du_doer)
+
     2026-12-02
 
     - 「[部活・サークル・同好会・オンサイトイベントに参加する](articles/club_activities)」ページ
@@ -177,11 +182,6 @@
 
     - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
         - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年11月24日時点)](https://x.com/atcoder/status/2125038210539716708)
-
-    2026-11-21
-
-    - 「[ヒューリスティック問題を解く](articles/heuristic)」ページ
-        - [参戦記 ; HACK TO THE FUTURE (AHC074)](https://satomshr.hatenablog.com/entry/2026/11/14/180921)
 
 === "書籍"
 
@@ -206,6 +206,17 @@
 
     <div align="center">
       <img loading="lazy" src="images/library/local_judge.png" alt="local judge">
+    </div>
+
+=== "コマンドラインツール"
+
+    2026-12-06
+
+    - 「[ソースコードにバグがないか確認](cli/test_tools)」ページ
+        - [hina-kura49/acrun](https://hina-kura49.github.io/acrun/) ![GitHub stars](https://img.shields.io/github/stars/hina-kura49/acrun?style=plastic)
+
+    <div align="center">
+      <img loading="lazy" src="images/cli/acrun.gif" alt="demo of acrun">
     </div>
 
 === "色変記事"
