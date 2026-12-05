@@ -141,25 +141,6 @@
       <img loading="lazy" src="images/web_app/atcoder_journey.png" alt="atcoder journey">
     </div>
 
-    2026-11-20
-
-    - 「[問題を解く](web_app/solve_problems)」ページ
-        - [Rosetta Problems](https://rosetta-problems-dev.pages.dev/)
-
-    - 「[コンテストに参加する](web_app/participate_in_contests)」ページ
-        - [Procon Notification](https://procon-notification.pages.dev/)
-
-    <div align="center">
-      <img loading="lazy" src="images/web_app/procon_notification.png" alt="procon notification">
-    </div>
-
-=== "ボット"
-
-    2026-11-20
-
-    - 「[Bot](bot)」ページ
-        - [Procon Notification](https://x.com/procon_notify)
-
 === "ユーザスクリプト"
 
     2026-12-05
@@ -178,15 +159,6 @@
 
     <div align="center">
       <img loading="lazy" src="images/userscript/atcoder_home_how_also_new_messages_marked_as_read.png" alt="">
-    </div>
-
-    2026-11-19
-
-    - 「[ライバルを探す・競う](user_scripts/rivals)」ページ
-        - [AtCoder Standings Custom Filter](https://github.com/sevenc-nanashi/atcoder_standings_custom_filter)
-
-    <div align="center">
-      <img loading="lazy" src="images/userscript/atcoder_standings_custom_filter.png" alt="atcoder standings custom filter">
     </div>
 
 === "記事"
@@ -210,41 +182,6 @@
 
     - 「[ヒューリスティック問題を解く](articles/heuristic)」ページ
         - [参戦記 ; HACK TO THE FUTURE (AHC074)](https://satomshr.hatenablog.com/entry/2026/11/14/180921)
-
-    2026-11-16
-
-    - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
-        - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年11月16日時点)](https://x.com/atcoder/status/2122148237184467453)
-
-    - 「[部活・サークル・同好会・オンサイトイベントに参加する](articles/club_activities)」ページ
-        - [「ゆるふわ競技プログラミングオンサイト at FORCIA #9」を開催しました](https://www.forcia.com/blog/003371.html)
-
-    2026-11-13
-
-    - 「[入門者・初心者向けの内容](articles/introduction)」ページ
-        - [日本最大のプログラミングコンテストサイト AtCoder 全世界での登録者数が100万人を突破！](https://prtimes.jp/main/html/rd/p/000000067.000028415.html)
-
-    2026-11-11
-
-    - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
-        - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年11月10日時点)](https://x.com/atcoder/status/2120021609721528666)
-
-    2026-11-10
-
-    - 「[ヒューリスティック問題を解く](articles/heuristic)」ページ
-        - [HACK TO THE FUTURE 2027 （AtCoder Heuristic Contest 074）参加記](https://kaede2020.hatenablog.com/entry/2026/11/09/190019)
-
-=== "ブログ"
-    アルゴリズム部門・ヒューリスティック部門におけるランキング上位の日本人ユーザのブログをまとめています(順不同)。
-
-    2026-11-12
-
-    - 「[ヒューリスティック部門 - C++](blogs/heuristic/cpp)」ページ
-        - [noimi](https://atcoder.jp/users/noimi?contestType=heuristic)さん - [はてなブログ](https://noimi.hatenablog.com/)
-        - [katonyonko](https://atcoder.jp/users/katonyonko?contestType=heuristic)さん - [Qiita](https://qiita.com/katonyonko)
-
-    - 「[ヒューリスティック部門 - Python](blogs/heuristic/python)」ページ
-        - [otarou](https://atcoder.jp/users/otarou?contestType=heuristic)さん - [Qiita](https://qiita.com/otarou)
 
 === "書籍"
 
@@ -271,25 +208,6 @@
       <img loading="lazy" src="images/library/local_judge.png" alt="local judge">
     </div>
 
-    2026-11-17
-
-    - 「[C++](libraries/cpp)」ページ
-        - [sevenc-nanashi/nanacpp](https://github.com/sevenc-nanashi/nanacpp) ![GitHub stars](https://img.shields.io/github/stars/sevenc-nanashi/nanacpp?style=plastic)
-
-    - 「[Others](libraries/others)」ページ
-        - [sevenc-nanashi/nanacl](https://github.com/sevenc-nanashi/nanacl) ![GitHub stars](https://img.shields.io/github/stars/sevenc-nanashi/nanacl?style=plastic)
-
-=== "コマンドラインツール"
-
-    2026-11-19
-
-    - 「[ソースコードにバグがないか確認](cli/test_tools)」ページ
-        - [Competitive Programming CLI](https://sevenc7c.com/competitive-programming-cli/ja/) ![GitHub stars](https://img.shields.io/github/stars/sevenc-nanashi/competitive-programming-cli?style=plastic)
-
-    <div align="center">
-      <img loading="lazy" src="images/cli/cpg.gif" alt="demo of Competitive Programming CLI (cpg)">
-    </div>
-
 === "色変記事"
 
     色変記事とは、コンテストの参加者が所定のレーティングに到達した喜びをつづった記事(動画も含む)のことです。
@@ -303,31 +221,6 @@
 
     - 「[レーティング1200〜1599(水色)](milestones/cyan)」ページ
         - [monerinngu](https://atcoder.jp/users/monerinngu)さん - [【色変記事】AtCoder初めてから2年で水色になりました](https://qiita.com/monerinngu0/items/0aec4b7ba7762475bfc4)
-
-    2026-11-15
-
-    - 「[レーティング1600〜1999(青色)](milestones/blue)」ページ
-        - [MNoNamer](https://atcoder.jp/users/MNoNamer)さん - [AtCoder：RubyとC++と自作ツールで入青した](https://zenn.dev/mnonamer/articles/atcoder-blue)
-
-    2026-11-11
-
-    - 「[レーティング1600〜1999(青色)](milestones/blue)」ページ
-        - [yoniha](https://atcoder.jp/users/yoniha)さん - [ABC482で入青しました！](https://qiita.com/yoniha/items/c5e23c033bf3e09d0f20)
-
-=== "国内外のコンテストサイト"
-
-    2026-11-20
-
-    - 「[BOJ (Baekjoon Online Judge)](related_contest_sites/boj)」ページ
-        - [Baekjoon Online Judge](https://www.acmicpc.net/)
-        - [solved.ac](https://solved.ac/en)
-
-    - 「[ICPC (国際大学対抗プログラミングコンテスト)](related_contest_sites/icpc)」ページ
-        - [ICPC Replay](https://icpc-replay.pages.dev/)
-
-    <div align="center">
-      <img loading = "lazy" src="images/related_contest_sites/icpc/icpc_replay.png" alt="icpc replay">
-    </div>
 
 === "アーカイブス"
 
