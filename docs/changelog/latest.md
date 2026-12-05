@@ -4,6 +4,13 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-06
+
+- [#13115](https://github.com/KATO-Hiro/AtCoderClans/pull/13115) - 「[Command Line Tools](../../cli)」の「[ソースコードにバグがないか確認](../../cli/test_tools)」ページに、以下のコマンドラインツールを追加。
+    - [hina-kura49/acrun](https://hina-kura49.github.io/acrun/) ![GitHub stars](https://img.shields.io/github/stars/hina-kura49/acrun?style=plastic)
+- [#13114](https://github.com/KATO-Hiro/AtCoderClans/pull/13114) - 「[Articles, Blogs, Books and Videos](../../media)」の「[部活・サークル・同好会・オンサイトイベントに参加する](../../articles/club_activities)」ページに、以下のXアカウントを追加。
+    - [Do'er](https://x.com/du_doer)
+
 ### 2026-12-05
 
 - [#13109](https://github.com/KATO-Hiro/AtCoderClans/pull/13109) - 「[Web apps and sites](../../web_app)」の「[問題を解く](../../web_app/solve_problems)」ページと「[Scripts](../../scripts)」の「[問題を解く](../../user_scripts/solve_problems)」ページに、以下のユーザスクリプトを追加。
