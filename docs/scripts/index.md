@@ -26,6 +26,7 @@ title: Scripts - はじめに
 - コンテストに参加したい
 - コンテストの成績・統計情報が見たい
 - Webページをより見やすくしたい
+- 複数の機能をまとめて導入したい
 - ライバルとなるユーザを探したい
 
 ## 目次
@@ -38,6 +39,7 @@ title: Scripts - はじめに
 - [コンテストに参加する](../user_scripts/participate_in_contests)
 - [コンテストの成績や関連する統計情報を見る](../user_scripts/view_scores)
 - [Webページに色付けする](../user_scripts/colors)
+- [複数の機能をまとめて導入](../user_scripts/multi_purpose)
 - [ライバルを探す・競う](../user_scripts/rivals)
 - [ネタスクリプト](../user_scripts/jokes)
 - [開発者向けの情報](../user_scripts/for_developers)
