@@ -242,9 +242,10 @@
 
     諸事情により事実上開発・提供が終了した(と思われる)サービス・ツールなどに対して、感謝や敬意を表するため掲載しています。
 
-    2026-12-05
+    2026-12-07
 
-    - Next-AC
+    - AtCoder Highlighter
+    - AtCoder Markdown Copier
 
 ## AtCoder公式グッズを購入する
 
