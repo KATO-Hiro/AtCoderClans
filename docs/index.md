@@ -223,6 +223,11 @@
 
     色変記事とは、コンテストの参加者が所定のレーティングに到達した喜びをつづった記事(動画も含む)のことです。
 
+    2026-12-07
+
+    - 「[レーティング400〜799(茶色)](milestones/brown)」ページ
+        - [ssmbc2929bartok](https://atcoder.jp/users/ssmbc2929bartok)さん - [AtCoderで茶色になったボク](https://qiita.com/ssmbc2929_bartok/items/c83ae658d60964e2b3c7)
+
     2026-12-03
 
     - 「[レーティング1600〜1999(青色)](milestones/blue)」ページ
