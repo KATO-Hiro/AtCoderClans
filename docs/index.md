@@ -143,6 +143,15 @@
 
 === "ユーザスクリプト"
 
+    2026-12-08
+
+    - 「[複数の機能をまとめて導入](user_scripts/multi_purpose)」ページ
+        - [CP Toolkit](https://greasyfork.org/ja/scripts/603262-cp-toolkit)
+
+    <div align="center">
+      <img loading="lazy" src="images/userscript/cp_toolkit.png" alt="cp toolkit">
+    </div>
+
     2026-12-05
 
     - 「[問題を解く](user_scripts/solve_problems)」ページ
@@ -242,10 +251,14 @@
 
     諸事情により事実上開発・提供が終了した(と思われる)サービス・ツールなどに対して、感謝や敬意を表するため掲載しています。
 
-    2026-12-07
+    2026-12-08
 
     - AtCoder Highlighter
     - AtCoder Markdown Copier
+
+    2026-12-05
+
+    - Next-AC
 
 ## AtCoder公式グッズを購入する
 

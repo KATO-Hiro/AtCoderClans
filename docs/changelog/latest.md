@@ -4,6 +4,14 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-08
+
+- [#13123](https://github.com/KATO-Hiro/AtCoderClans/pull/13123) - 「[Scripts](../../scripts)」に「[複数の機能をまとめて導入](../../user_scripts/multi_purpose)」ページを新設し、以下のユーザスクリプトを追加。
+    - [CP Toolkit](https://greasyfork.org/ja/scripts/603262-cp-toolkit)
+- [#13123](https://github.com/KATO-Hiro/AtCoderClans/pull/13123) - (破壊的な変更) 更新が終了したユーザスクリプトを「[Archives](../../archived)」ページに移動。
+    - AtCoder Highlighter
+    - AtCoder Markdown Copier
+
 ### 2026-12-07
 
 - [#13119](https://github.com/KATO-Hiro/AtCoderClans/pull/13119) - 「[Milestones](../../milestones/brown)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
