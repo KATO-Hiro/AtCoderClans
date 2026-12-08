@@ -25,11 +25,15 @@
 title: 複数の機能をまとめて導入
 ---
 
-- [CP Toolkit](https://greasyfork.org/ja/scripts/603262-cp-toolkit) - AtCoder を中心に、問題文・提出・解説・コンテスト・成績に関する補助機能を1本にまとめたユーザスクリプト。機能ごとにオン・オフを切り替えられる。yukicoder・Codeforces・AOJ・Library Checker・paiza でも一部の機能が使える。
+- [CP Toolkit](https://greasyfork.org/ja/scripts/603262-cp-toolkit) - 問題文の読解・提出・解説・成績などに関連する機能をまとめて導入できる。機能単位でオン・オフを切り替え可能。
+
+    <div align="center">
+      <img loading="lazy" src="../../images/userscript/cp_toolkit.png" alt="cp toolkit">
+    </div>
 ```
 
 - ページタイトルと同じ文言の `##` 見出しは重複になるため置かない。掲載数が増えて分類が必要になった時点で `##` 見出しを追加する。
-- スクリーンショットは載せない。
+- スクリーンショットとして `docs/images/userscript/cp_toolkit.png` を載せる。
 
 ### 2. `mkdocs.yml`
 
@@ -125,13 +129,17 @@ title: 複数の機能をまとめて導入
 
 #### 5-2. `docs/index.md`（「ユーザスクリプト」タブ）
 
-先頭（現在の `2026-12-05` の前）に追加する。画像は載せない。
+先頭（現在の `2026-12-05` の前）に追加する。画像は新規ページと同じ `cp_toolkit.png` を載せる。
 
 ```markdown
     2026-12-07
 
     - 「[複数の機能をまとめて導入](user_scripts/multi_purpose)」ページ
         - [CP Toolkit](https://greasyfork.org/ja/scripts/603262-cp-toolkit)
+
+    <div align="center">
+      <img loading="lazy" src="images/userscript/cp_toolkit.png" alt="cp toolkit">
+    </div>
 ```
 
 日付はマージ日に合わせる。
@@ -146,6 +154,8 @@ title: 複数の機能をまとめて導入
 | 1 | `docs: Add dev-note (#12974)` | 本ファイル |
 | 2 | `feat: Add a page for userscripts with multiple features (#12974)` | `docs/user_scripts/multi_purpose.md`, `mkdocs.yml`, `docs/scripts/index.md` |
 | 3 | `breaking: Move userscripts merged into a successor to archives (#12974)` | `docs/user_scripts/colors.md`, `docs/user_scripts/read_editorials.md`, `docs/archived/outdated_information.md`, `docs/index.md`（アーカイブス） |
+| 4 | `feat: Update description and add image for a userscript (#12974)` | `docs/user_scripts/multi_purpose.md`, `docs/images/userscript/cp_toolkit.png` |
+| 5 | `docs: Update dev-note (#12974)` | 本ファイル |
 | 別 PR | `docs: Update CHANGELOG (#YYYYY)` | `docs/changelog/latest.md`, `docs/index.md`（ユーザスクリプト） |
 
 `workflow.md` の規約に従い、changelog 本文・コミットメッセージ・PR タイトルには作者名を記載しない。
@@ -165,7 +175,7 @@ title: 複数の機能をまとめて導入
 
 1. ファイル名は `multi_purpose.md`、ページタイトルは「複数の機能をまとめて導入」。
 2. nav の位置は「Webページに色付けする」と「ライバルを探す・競う」の間。
-3. スクリーンショットは載せない。
+3. スクリーンショット（`cp_toolkit.png`）を新規ページと `docs/index.md` の「ユーザスクリプト」タブに載せる（当初は見送る予定だったが、2026-12-08 に変更）。紹介文も短く書き直した。
 4. Local Runner の掲載は見送る。
 5. 新規掲載と Archives への移動は1つの PR にまとめ、コミットは分ける。本 plan も同じ PR に別コミットで含める。
 6. 更新履歴（`docs/changelog/latest.md` と `docs/index.md` の「ユーザスクリプト」タブ）は別 PR とする。
