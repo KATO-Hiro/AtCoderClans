@@ -125,8 +125,6 @@ title: 解説を読む
       <img loading="lazy" src="../../images/userscript/atcoder_bookmark_manager.png" alt="atcoder bookmark manager">
     </div>
 
-- [AtCoder Markdown Copier](https://greasyfork.org/ja/scripts/580283-atcoder-markdown-copier) - 「問題」ページの問題文をクリップボードにコピーできる。数式やコードブロックは Markdown 記法で保持される。
-
 ### 外部サービス
 
 - [AtCoder Problems Marker](https://greasyfork.org/ja/scripts/395711-atcoder-problems-marker) - [AtCoder Problems](https://kenkoooo.com/atcoder/) で表示される問題に、ユーザが独自のマーカー(解説ACなど)を付けられるようにする。

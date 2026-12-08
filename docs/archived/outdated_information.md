@@ -415,6 +415,10 @@ title: 更新停止の可能性が高い
       <img loading = "lazy" src="../../images/userscript/atcoder_hide_editorial.png" alt="atcoder hide editorial">
     </div>
 
+- [AtCoder Markdown Copier](https://greasyfork.org/ja/scripts/580283-atcoder-markdown-copier) - 「問題」ページの問題文をクリップボードにコピーできる。数式やコードブロックは Markdown 記法で保持される。
+    - 確認した日: 2026/12/07
+    - 理由: 作者が更新を終了し、[CP Toolkit](https://greasyfork.org/ja/scripts/603262-cp-toolkit)に機能を統合したため。
+
 ### コンテストの成績や関連する統計情報を見る
 
 - [ac-predictor-minimal](https://greasyfork.org/ja/scripts/386999-ac-predictor-minimal) - [ac-predictor](https://greasyfork.org/ja/scripts/369954-ac-predictor)の機能限定版。スクリプトの透明性を確保する観点から、パフォーマンスを表示するのは「順位表」ページに限定される。
@@ -492,6 +496,14 @@ title: 更新停止の可能性が高い
 
     <div align="center">
       <img loading = "lazy" src="../../images/userscript/atcoder_heuristic_rating_coloring.png" alt="atcoder heuristic rating coloring">
+    </div>
+
+- [AtCoder Highlighter](https://greasyfork.org/ja/scripts/566471-atcoder-highlighter) - 問題文や制約の数字、数式の変数、実行時間制限・メモリ制限を強調する。配色もそれぞれ変更可能。
+    - 確認した日: 2026/12/07
+    - 理由: 作者が更新を終了し、[CP Toolkit](https://greasyfork.org/ja/scripts/603262-cp-toolkit)に機能を統合したため。
+
+    <div align="center">
+      <img loading = "lazy" src="../../images/userscript/atcoder_highlighter.png" alt="atcoder highlighter">
     </div>
 
 - [atcoder-tasks-dropdown-menu-colorizer](https://greasyfork.org/ja/scripts/444170-atcoder-tasks-dropdown-menu-colorizer) - 「問題」ページのドロップダウンメニューに、[atcoder-tasks-page-colorizer](https://greasyfork.org/ja/scripts/380404-atcoder-tasks-page-colorizer)と同じ色付けを行う。

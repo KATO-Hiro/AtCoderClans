@@ -48,14 +48,6 @@ Webページの背景色の変更や文字・提出コード・問題の正誤�
       <img loading = "lazy" src="../../images/userscript/highlight_atcoder_contest_not_2100.png" alt="highlight atcoder contest not 2100">
     </div>
 
-### 問題文
-
-- [AtCoder Highlighter](https://greasyfork.org/ja/scripts/566471-atcoder-highlighter) - 問題文や制約の数字、数式の変数、実行時間制限・メモリ制限を強調する。配色もそれぞれ変更可能。
-
-    <div align="center">
-      <img loading = "lazy" src="../../images/userscript/atcoder_highlighter.png" alt="atcoder highlighter">
-    </div>
-
 ### 問題の実行時間制限・メモリ制限
 
 - [Time Limit Emphasizer](https://greasyfork.org/ja/scripts/406381-time-limit-emphasizer) - 問題の実行時間制限が2secでない場合に赤大文字で強調する。
