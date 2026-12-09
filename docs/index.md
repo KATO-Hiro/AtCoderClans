@@ -299,8 +299,3 @@
 - kuuso
 - NAVYSHUNTA
 - tomii9273
-
-### 🙂 Special Supporter
-
-- tokugh
-- ONPU3
