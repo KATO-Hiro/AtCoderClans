@@ -61,6 +61,14 @@ title: クイズ・ゲーム・ネタアプリ
       <img loading = "lazy" src="../../images/web_app/cpluspuls_for_competitive_programmer.png" alt="typing game for cpluspuls competitive programmer">
     </div>
 
+## ファンサイト
+
+- [chokud.ai](https://chokud.ai/index.html) - 有志による[chokudai](https://x.com/chokudai)さんのファンサイト。同氏が登場するゲームや語録などがまとめられている。
+
+    <div align="center">
+      <img loading="lazy" src="../../images/web_app/chokudai_shooter.png" alt="chokud ai">
+    </div>
+
 ## ネタアプリ
 
 ### 問題を解く / ダイエットをサポート
