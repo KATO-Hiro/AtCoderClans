@@ -4,6 +4,7 @@ title: レーティング400〜799(茶色)
 
 ## 2026年
 
+- [AtCoderで入茶した！](https://qiita.com/Ruby1031/items/9d6df9f2e618c5ea66ce) - [Ruby1031](https://qiita.com/Ruby1031)さんが、2026年12月8日に公開。
 - [AtCoderで茶色になったボク](https://qiita.com/ssmbc2929_bartok/items/c83ae658d60964e2b3c7) - [ssmbc2929bartok](https://atcoder.jp/users/ssmbc2929bartok)さんが、2026年12月7日に公開。
 - [入茶記事](https://qiita.com/akasako/items/e06e768b2f8dbaf9a02e) - [aksk](https://atcoder.jp/users/aksk)さんが、2026年9月6日に達成。
 - [入茶しました！！！嬉しい！！！](https://note.com/kan_38/n/n9af9671211d9) - [kanta38](https://atcoder.jp/users/kanta38)さんが、2026年5月31日に公開。
