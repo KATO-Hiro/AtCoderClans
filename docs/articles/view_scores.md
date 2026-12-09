@@ -7,10 +7,11 @@ title: コンテストに関する統計情報を見る
 ### 2026年
 
 - [AtCoder Junior League 2026 Winter - 学校ランキング](https://x.com/atcoder/status/2107041324038082862) - 中学および高校のアルゴリズム部門・ヒューリスティック部門の学校別ランキング。2026年10月5日時点。
-    - [2026年11月30日時点](https://x.com/atcoder/status/2127222596186120332)
+    - [2026年12月8日時点](https://x.com/atcoder/status/2130109494994833421)
 
     ??? info "これまでのランキング"
 
+        - [2026年11月30日時点](https://x.com/atcoder/status/2127222596186120332)
         - [2026年11月24日時点](https://x.com/atcoder/status/2125038210539716708)
         - [2026年11月16日時点](https://x.com/atcoder/status/2122148237184467453)
         - [2026年11月10日時点](https://x.com/atcoder/status/2120021609721528666)
