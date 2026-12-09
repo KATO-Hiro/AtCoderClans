@@ -52,6 +52,12 @@ title: コンテストの成績に関連するサービス
       <img loading = "lazy" src="../../images/web_app/atcoder_anytime.png" alt="atcoder anytime">
     </div>
 
+- [AtCoder レート再計算シミュレーター](https://frostflower753.github.io/rating-recalculation-estimator/) - ABC430以降の退会・BANユーザーを除外した推定レーティングの変動を表示する。
+
+    <div align="center">
+      <img loading="lazy" src="../../images/web_app/rating_recalculation_estimator.png" alt="rating recalculation estimator">
+    </div>
+
 - [もすーんバチャ Rating Page](https://mosoon.net/mov_rating/top.html) - [MoSooN](https://atcoder.jp/users/MoSooN)さん主催のバーチャルコンテストの結果に基づいて、レーティングのランキングが集計されている。
 
     <div align="center">
