@@ -105,24 +105,29 @@
 
 直近1〜2週間の更新状況を掲載しています(ベータ版)。
 
-=== "スポンサー"
-
-    2026-11-07
-
-    本サービスのスポンサーを掲載(敬称略、順不同)。ご支援いただき、ありがとうございます。
-
-    - [kuuso](https://github.com/kuuso)
-    - [NAVYSHUNTA](https://github.com/NAVYSHUNTA)
-    - [tokugh](https://github.com/tokugh)
-    - [ONPU3](https://github.com/ONPU3)
-
 === "ホーム"
 
-    2026-11-23
+    2026-12-09
 
-    - [AtCoder Grand Contest 参加・録画ルール - 20261121版](https://info.atcoder.jp/entry/agc_proctoring_rules_ja)
+    - [レート再計算について](https://atcoder.jp/posts/zy46m0)
 
 === "Webアプリ・Webサイト"
+
+    2026-12-09
+
+    - 「[コンテストの成績に関連するサービス](web_app/services_using_scores)」ページ
+        - [AtCoder レート再計算シミュレーター](https://frostflower753.github.io/rating-recalculation-estimator/)
+
+    <div align="center">
+      <img loading="lazy" src="images/web_app/rating_recalculation_estimator.png" alt="rating recalculation estimator">
+    </div>
+
+    - 「[クイズ・ゲーム・ネタアプリ](web_app/quiz_and_game)」ページ
+        - [chokud.ai](https://chokud.ai/index.html)
+
+    <div align="center">
+      <img loading="lazy" src="images/web_app/chokudai_shooter.png" alt="chokud ai">
+    </div>
 
     2026-12-05
 
@@ -173,6 +178,11 @@
 
 === "記事"
 
+    2026-12-09
+
+    - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
+        - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年12月8日時点)](https://x.com/atcoder/status/2130109494994833421)
+
     2026-12-06
 
     - 「[部活・サークル・同好会・オンサイトイベントに参加する](articles/club_activities)」ページ
@@ -187,11 +197,6 @@
 
     - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
         - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年11月30日時点)](https://x.com/atcoder/status/2127222596186120332)
-
-    2026-11-25
-
-    - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
-        - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年11月24日時点)](https://x.com/atcoder/status/2125038210539716708)
 
 === "書籍"
 
@@ -247,6 +252,13 @@
 
     - 「[レーティング1200〜1599(水色)](milestones/cyan)」ページ
         - [monerinngu](https://atcoder.jp/users/monerinngu)さん - [【色変記事】AtCoder初めてから2年で水色になりました](https://qiita.com/monerinngu0/items/0aec4b7ba7762475bfc4)
+
+=== "国内外のコンテストサイト"
+
+    2026-12-09
+
+    - 「[ICPC (国際大学対抗プログラミングコンテスト)](related_contest_sites/icpc)」ページ
+        - [ICPC Yokohama Regional 2026 参加記 yoniha視点](https://qiita.com/yoniha/items/22e211cbb3d6115f251e)
 
 === "アーカイブス"
 

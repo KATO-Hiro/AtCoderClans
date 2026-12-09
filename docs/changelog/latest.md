@@ -4,6 +4,19 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-09
+
+- [#13139](https://github.com/KATO-Hiro/AtCoderClans/pull/13139) - 「[Web apps and sites](../../web_app)」の「[クイズ・ゲーム・ネタアプリ](../../web_app/quiz_and_game)」ページに、以下のファンサイトを追加。
+    - [chokud.ai](https://chokud.ai/index.html)
+- [#13138](https://github.com/KATO-Hiro/AtCoderClans/pull/13138) - 「[Home](../..)」ページに、以下の記事を掲載。
+    - [レート再計算について](https://atcoder.jp/posts/zy46m0)
+- [#13137](https://github.com/KATO-Hiro/AtCoderClans/pull/13137) - 「[Web apps and sites](../../web_app)」の「[コンテストの成績に関連するサービス](../../web_app/services_using_scores)」ページに、以下のWebサービスを追加。
+    - [AtCoder レート再計算シミュレーター](https://frostflower753.github.io/rating-recalculation-estimator/)
+- [#13135](https://github.com/KATO-Hiro/AtCoderClans/pull/13135) - 「[Related Contest Sites](../../related_contest_sites)」の「[ICPC (国際大学対抗プログラミングコンテスト)](../../related_contest_sites/icpc)」ページに、以下の記事を追加。
+    - [ICPC Yokohama Regional 2026 参加記 yoniha視点](https://qiita.com/yoniha/items/22e211cbb3d6115f251e)
+- [#13133](https://github.com/KATO-Hiro/AtCoderClans/pull/13133) - 「[Articles, Blogs, Books and Videos](../../media)」の「[コンテストに関する統計情報を見る](../../articles/view_scores)」ページに、以下のポストを追加。
+    - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年12月8日時点)](https://x.com/atcoder/status/2130109494994833421)
+
 ### 2026-12-08
 
 - [#13123](https://github.com/KATO-Hiro/AtCoderClans/pull/13123) - 「[Scripts](../../scripts)」に「[複数の機能をまとめて導入](../../user_scripts/multi_purpose)」ページを新設し、以下のユーザスクリプトを追加。
