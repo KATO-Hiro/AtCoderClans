@@ -10,10 +10,6 @@ title: パズル・クイズ系コンテスト
       <img loading = "lazy" src="../../images/related_contest_sites/kbc/kbc.png" alt="kbc">
     </div>
 
-### 記事
-
-- [くそなぞなぞ青色になるまでにやったこと - little star's memory](https://koboshi-kyopro.hatenablog.com/entry/2021/11/06/220449) - [koboshi](https://shitforces.herokuapp.com/account/koboshi)さんが、2021年11月6日に青色くそなぞなぞerに昇格。
-
 ## MAO (Markov Algorithm Online)
 
 - [Markov Algorithm Online](https://mao.snuke.org/) - マルコフアルゴリズムを利用したパズル形式の問題を解くことができるWebサイト。

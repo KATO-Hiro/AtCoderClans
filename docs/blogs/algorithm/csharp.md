@@ -13,7 +13,6 @@ title: C&#35;
 
 |ユーザ名 (敬称略)|ブログ / Qiita|備考|
 |:--:|:--:|:--|
-|camypaper|[Bitbucket](https://camypaper.bitbucket.io/)|2018年1月以降、新規の記事を確認できず。|
 |keymoon|[はてなブログ](https://keymoon.hatenablog.com/)||
 
 ## レーティング2000〜2399(黄色)
