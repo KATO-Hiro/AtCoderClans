@@ -167,15 +167,6 @@
       <img loading="lazy" src="images/userscript/novisteps_grade_filter.png" alt="novisteps grade filter">
     </div>
 
-    2026-11-26
-
-    - 「[コンテストに参加する](user_scripts/participate_in_contests)」ページ
-        - [AtCoder Home - 新着は既読でも表示](https://greasyfork.org/ja/scripts/607034-atcoder-home-%E6%96%B0%E7%9D%80%E3%81%AF%E6%97%A2%E8%AA%AD%E3%81%A7%E3%82%82%E8%A1%A8%E7%A4%BA)
-
-    <div align="center">
-      <img loading="lazy" src="images/userscript/atcoder_home_how_also_new_messages_marked_as_read.png" alt="">
-    </div>
-
 === "記事"
 
     2026-12-09
@@ -238,6 +229,11 @@
 
     色変記事とは、コンテストの参加者が所定のレーティングに到達した喜びをつづった記事(動画も含む)のことです。
 
+    2026-12-10
+
+    - 「[レーティング400〜799(茶色)](milestones/brown)」ページ
+        - [Ruby1031](https://qiita.com/Ruby1031)さん - [AtCoderで入茶した！](https://qiita.com/Ruby1031/items/9d6df9f2e618c5ea66ce)
+
     2026-12-07
 
     - 「[レーティング400〜799(茶色)](milestones/brown)」ページ
@@ -263,6 +259,12 @@
 === "アーカイブス"
 
     諸事情により事実上開発・提供が終了した(と思われる)サービス・ツールなどに対して、感謝や敬意を表するため掲載しています。
+
+    2026-12-10
+
+    - 競プロerのための群論 (swapと順列と対称群)
+    - くそなぞなぞ青色になるまでにやったこと - little star's memory
+    - Bitbucket - camypaper
 
     2026-12-08
 

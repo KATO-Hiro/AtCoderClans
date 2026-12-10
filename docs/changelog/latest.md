@@ -4,6 +4,12 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-10
+
+- [#13145](https://github.com/KATO-Hiro/AtCoderClans/pull/13145) - (破壊的な変更) リンク切れの記事・ブログを「[Archives](../../archived)」ページに移動。
+- [#13143](https://github.com/KATO-Hiro/AtCoderClans/pull/13143) - 「[Milestones](../../milestones/brown)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
+    - レーティング400から799まで(茶色)に[Ruby1031](https://qiita.com/Ruby1031)さんの[記事](https://qiita.com/Ruby1031/items/9d6df9f2e618c5ea66ce)を追加。
+
 ### 2026-12-09
 
 - [#13139](https://github.com/KATO-Hiro/AtCoderClans/pull/13139) - 「[Web apps and sites](../../web_app)」の「[クイズ・ゲーム・ネタアプリ](../../web_app/quiz_and_game)」ページに、以下のファンサイトを追加。
