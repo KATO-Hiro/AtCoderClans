@@ -260,6 +260,9 @@ title: リンク切れ
 
 ### 数学を学ぶ
 
+- [競プロerのための群論 (swapと順列と対称群)](https://koboshi-kyopro.hatenablog.com/entry/2020/08/21/211615) - 競技プログラミングにおけるswapや順列に関する問題を群論（特に対称群）の視点から捉えることを目標にした記事。群論の入門という位置付けにもなっている。
+    - 確認した日: 2026/12/10
+
 - [Cognicull](https://cognicull.com/ja) - さまざまな数学用語が分かりやすく解説されているWebサイト。また、自然科学や工学に関する内容も含まれている。
     - 確認した日: 2025/10/07
 
@@ -317,6 +320,8 @@ title: リンク切れ
 
 ## ブログ
 
+- [Bitbucket - camypaper](https://camypaper.bitbucket.io/)
+    - 確認した日: 2026/12/10
 - [はてなブログ - MtSaka](https://mt-saka.hatenablog.com)
     - 確認した日: 2026/06/17
 - |[はてなブログ - hirayuu_At](https://halc-kyopro.hatenablog.com/)
@@ -707,6 +712,11 @@ title: リンク切れ
     <div align="center">
       <img loading = "lazy" src="../../images/related_contest_sites/wind_bel_contest/wind_bel_contest.png" alt="wind bel contest">
     </div>
+
+### くそなぞなぞ Beginner Contest
+
+- [くそなぞなぞ青色になるまでにやったこと - little star's memory](https://koboshi-kyopro.hatenablog.com/entry/2021/11/06/220449) - [koboshi](https://shitforces.herokuapp.com/account/koboshi)さんが、2021年11月6日に青色くそなぞなぞerに昇格。
+    - 確認した日: 2026/12/10
 
 ### 数学系コンテスト
 
