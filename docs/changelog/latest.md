@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-11
+
+- [#13149](https://github.com/KATO-Hiro/AtCoderClans/pull/13149) - 「[Milestones](../../milestones/green)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
+    - レーティング800から1199まで(緑色)に[Ikupika](https://atcoder.jp/users/Ikupika)さんの[記事](https://qiita.com/Ikupika/items/bce04256f002630b7c73)を追加。
+
 ### 2026-12-10
 
 - [#13145](https://github.com/KATO-Hiro/AtCoderClans/pull/13145) - (破壊的な変更) リンク切れの記事・ブログを「[Archives](../../archived)」ページに移動。
