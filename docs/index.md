@@ -229,6 +229,11 @@
 
     色変記事とは、コンテストの参加者が所定のレーティングに到達した喜びをつづった記事(動画も含む)のことです。
 
+    2026-12-11
+
+    - 「[レーティング800〜1199(緑色)](milestones/green)」ページ
+        - [Ikupika](https://atcoder.jp/users/Ikupika)さん - [緑になったよ](https://qiita.com/Ikupika/items/bce04256f002630b7c73)
+
     2026-12-10
 
     - 「[レーティング400〜799(茶色)](milestones/brown)」ページ
