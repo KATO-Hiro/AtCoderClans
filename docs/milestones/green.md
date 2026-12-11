@@ -9,6 +9,7 @@ title: レーティング800〜1199(緑色)
 
 ### アルゴリズム部門
 
+- [緑になったよ](https://qiita.com/Ikupika/items/bce04256f002630b7c73) - [Ikupika](https://atcoder.jp/users/Ikupika)さんが、2026年12月11日に公開。
 - [可読性に乏しい入緑記事](https://qiita.com/Hysella/items/30e991df269677f2982c) - [Hysella](https://atcoder.jp/users/Hysella)さんが、2026年10月11日に達成。
 - [某星人が3年間戦った戦場へ、いざ参らん。](https://qiita.com/tanekei/items/d3d322e2136a4d9659fc) - [Uzawa_Reisa](https://atcoder.jp/users/Uzawa_Reisa)さんが、2026年10月3日に達成。
 - [入緑記事【atcoder】](https://zenn.dev/bule/articles/7af25b3045b201) - [bulebrainbrand](https://atcoder.jp/users/bulebrainbrand)さんが、2026年9月26日に達成。
