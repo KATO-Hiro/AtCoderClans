@@ -26,6 +26,12 @@ title: コンテストに関する統計情報
       <img loading = "lazy" src="../../images/web_app/atcoder_users_viewer.png" alt="atcoder users viewer">
     </div>
 
+- [AtCoder Writer Analysis](https://pqalgo.github.io/atcoder-writer-analysis/) - Writer 別の参加回数・勝ち数・勝率・レーティング変動などを表示する。
+
+    <div align="center">
+      <img loading="lazy" src="../../images/web_app/atcoder_writer_analysis.png" alt="atcoder writer analysis">
+    </div>
+
 ### 正解数
 
 - [AC Counter](https://ac-counter.onrender.com) - 任意のユーザが正解した問題数を表示する。以下のコンテストサイトに対応。
