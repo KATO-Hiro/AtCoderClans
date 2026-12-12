@@ -113,6 +113,15 @@
 
 === "Webアプリ・Webサイト"
 
+    2026-12-12
+
+    - 「[コンテストに関する統計情報](web_app/statistics)」ページ
+        - [AtCoder Writer Analysis](https://pqalgo.github.io/atcoder-writer-analysis/)
+
+    <div align="center">
+      <img loading="lazy" src="images/web_app/atcoder_writer_analysis.png" alt="atcoder writer analysis">
+    </div>
+
     2026-12-09
 
     - 「[コンテストの成績に関連するサービス](web_app/services_using_scores)」ページ
@@ -189,13 +198,6 @@
     - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
         - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年11月30日時点)](https://x.com/atcoder/status/2127222596186120332)
 
-=== "書籍"
-
-    2026-11-27
-
-    - 「[書籍](books)」ページ
-        - [けいぷろ！](https://kakuyomu.jp/works/2912051603150496743)
-
 === "動画"
 
     2026-12-01
@@ -248,11 +250,6 @@
 
     - 「[レーティング1600〜1999(青色)](milestones/blue)」ページ
         - [primesosu](https://atcoder.jp/users/primesosu)さん - [初心者が青コーダーになるまで](https://primesosu.hatenablog.com/entry/atcoder-blue-2026)
-
-    2026-11-28
-
-    - 「[レーティング1200〜1599(水色)](milestones/cyan)」ページ
-        - [monerinngu](https://atcoder.jp/users/monerinngu)さん - [【色変記事】AtCoder初めてから2年で水色になりました](https://qiita.com/monerinngu0/items/0aec4b7ba7762475bfc4)
 
 === "国内外のコンテストサイト"
 

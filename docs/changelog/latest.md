@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-12
+
+- [#13152](https://github.com/KATO-Hiro/AtCoderClans/pull/13152) - 「[Web apps and sites](../../web_app)」の「[コンテストに関する統計情報](../../web_app/statistics)」ページに、以下のWebサービスを追加。
+    - [AtCoder Writer Analysis](https://pqalgo.github.io/atcoder-writer-analysis/)
+
 ### 2026-12-11
 
 - [#13149](https://github.com/KATO-Hiro/AtCoderClans/pull/13149) - 「[Milestones](../../milestones/green)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
