@@ -4,6 +4,14 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-13
+
+- [#13158](https://github.com/KATO-Hiro/AtCoderClans/pull/13158) - 「[Articles, Blogs, Books and Videos](../../media)」の「[コードを書くための環境構築を行う](../../articles/development_env)」ページに、以下の記事を追加。
+    - [ばるとーく流競技プログラミング環境を構築してみた話](https://qiita.com/ssmbc2929_bartok/items/d692e9ceb801fe1f0b5e)
+        - [ssmbc2929bartok/cp-env](https://github.com/ssmbc2929bartok/cp-env) ![GitHub Repo stars](https://img.shields.io/github/stars/ssmbc2929bartok/cp-env?style=plastic)
+- [#13157](https://github.com/KATO-Hiro/AtCoderClans/pull/13157) - 「[Web apps and sites](../../web_app)」の「[コンテストに関する統計情報](../../web_app/statistics)」ページで掲載している「[AtCoder Journey](https://atcoder-journey.manabeai.com)」の関連記事を追加。
+    - [AtCoder JourneyでAtCoderと共に歩んだ日々を振り返ろう](https://manabeai.com/posts/atcoder-journey)
+
 ### 2026-12-12
 
 - [#13152](https://github.com/KATO-Hiro/AtCoderClans/pull/13152) - 「[Web apps and sites](../../web_app)」の「[コンテストに関する統計情報](../../web_app/statistics)」ページに、以下のWebサービスを追加。
