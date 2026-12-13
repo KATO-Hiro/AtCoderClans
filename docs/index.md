@@ -113,6 +113,11 @@
 
 === "Webアプリ・Webサイト"
 
+    2026-12-13
+
+    - 「[コンテストに関する統計情報](web_app/statistics)」ページ
+        - [AtCoder JourneyでAtCoderと共に歩んだ日々を振り返ろう](https://manabeai.com/posts/atcoder-journey)
+
     2026-12-12
 
     - 「[コンテストに関する統計情報](web_app/statistics)」ページ
@@ -178,6 +183,12 @@
 
 === "記事"
 
+    2026-12-13
+
+    - 「[コードを書くための環境構築を行う](articles/development_env)」ページ
+        - [ばるとーく流競技プログラミング環境を構築してみた話](https://qiita.com/ssmbc2929_bartok/items/d692e9ceb801fe1f0b5e)
+            - [ssmbc2929bartok/cp-env](https://github.com/ssmbc2929bartok/cp-env) ![GitHub Repo stars](https://img.shields.io/github/stars/ssmbc2929bartok/cp-env?style=plastic)
+
     2026-12-09
 
     - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
@@ -204,17 +215,6 @@
 
     - 「[YouTube - チャンネル](youtube/channel)」ページ
         - [ゆづねこ](https://www.youtube.com/@YuzunekoV/streams)
-
-=== "ライブラリ・スニペット"
-
-    2026-11-29
-
-    - 「[ライブラリチェッカー](libraries/library_checker)」ページ
-        - [Local Judge](https://hiromi-ayase.github.io/local-judge/)
-
-    <div align="center">
-      <img loading="lazy" src="images/library/local_judge.png" alt="local judge">
-    </div>
 
 === "コマンドラインツール"
 
