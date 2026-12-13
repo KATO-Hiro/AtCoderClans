@@ -9,6 +9,7 @@ title: コンテストに関する統計情報
 ### 複数の指標
 
 - [AtCoder Journey](https://atcoder-journey.manabeai.com) - コンテストの参加状況を時系列で可視化するとともに、さまざまな統計を見ることができる。
+    - [作者による技術解説記事](https://manabeai.com/posts/atcoder-journey)
 
     <div align="center">
       <img loading="lazy" src="../../images/web_app/atcoder_journey.png" alt="atcoder_journey">
