@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-15
+
+- [#13170](https://github.com/KATO-Hiro/AtCoderClans/pull/13170) - 「[Milestones](../../milestones/cyan)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
+    - レーティング1200から1599まで(水色)に[satomshr](https://atcoder.jp/users/satomshr)さんの[記事](https://qiita.com/satomshr/items/af7abfa65757665ec7b4)を追加。
+
 ### 2026-12-14
 
 - [#13168](https://github.com/KATO-Hiro/AtCoderClans/pull/13168) - 「[Articles, Blogs, Books and Videos](../../media)」の「[コンテストに関する統計情報を見る](../../articles/view_scores)」ページに、以下のポストを追加。

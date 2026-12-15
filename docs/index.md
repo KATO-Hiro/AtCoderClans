@@ -236,6 +236,11 @@
 
     色変記事とは、コンテストの参加者が所定のレーティングに到達した喜びをつづった記事(動画も含む)のことです。
 
+    2026-12-15
+
+    - 「[レーティング1200〜1599(水色)](milestones/cyan)」ページ
+        - [satomshr](https://atcoder.jp/users/satomshr)さん - [【色変記事】AtCoder で水色になりました](https://qiita.com/satomshr/items/af7abfa65757665ec7b4)
+
     2026-12-11
 
     - 「[レーティング800〜1199(緑色)](milestones/green)」ページ
