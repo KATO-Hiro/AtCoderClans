@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-16
+
+- [#13174](https://github.com/KATO-Hiro/AtCoderClans/pull/13174) - 「[Articles, Blogs, Books and Videos](../../media)」の「[YouTube - チャンネル](../../youtube/channel)」ページに、以下のチャンネルを追加。
+    - [cled0328](https://www.youtube.com/playlist?list=PLNCf1gLeYTxU)
+
 ### 2026-12-15
 
 - [#13170](https://github.com/KATO-Hiro/AtCoderClans/pull/13170) - 「[Milestones](../../milestones/cyan)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。

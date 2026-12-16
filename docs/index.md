@@ -204,22 +204,12 @@
     - 「[部活・サークル・同好会・オンサイトイベントに参加する](articles/club_activities)」ページ
         - [Do'er](https://x.com/du_doer)
 
-    2026-12-02
-
-    - 「[部活・サークル・同好会・オンサイトイベントに参加する](articles/club_activities)」ページ
-        - [OECUプログラミングサークル](https://x.com/oecuprogramming)
-
-    2026-11-30
-
-    - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
-        - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年11月30日時点)](https://x.com/atcoder/status/2127222596186120332)
-
 === "動画"
 
-    2026-12-01
+    2026-12-16
 
     - 「[YouTube - チャンネル](youtube/channel)」ページ
-        - [ゆづねこ](https://www.youtube.com/@YuzunekoV/streams)
+        - [cled0328](https://www.youtube.com/playlist?list=PLNCf1gLeYTxU)
 
 === "コマンドラインツール"
 
