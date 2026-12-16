@@ -37,6 +37,7 @@ title: チャンネル
 ## YouTuber
 
 - [Ang](https://www.youtube.com/@ang-1630/streams) - [Ang107](https://atcoder.jp/users/Ang107)さんのチャンネル。コンテストの実況動画が公開されている。
+- [cled0328](https://www.youtube.com/playlist?list=PLNCf1gLeYTxU) - [cled0328](https://atcoder.jp/users/cled0328)さんのチャンネル。コンテストの実況動画が公開されている。
 - [Gennady Korotkevich](https://www.youtube.com/channel/UCkySD00cmDWYHXA31hqRYRw) - 世界最強の競技プログラマーである[tourist](https://atcoder.jp/users/tourist)さんのチャンネル。
 - [heno 239](https://www.youtube.com/channel/UCmYTD76ZGm8hcrzaI7xJLAg) - レッドコーダー（競技プログラマーとして世界最高峰の実力の持ち主であることを示す）の[heno239](https://atcoder.jp/users/heno239)さんのチャンネル。過去問の早解き、2人で1行ずつ交互にコーディングしてACを目指す動画などが公開されている。
 - [maspy](https://www.youtube.com/@maspy-cp) - レッドコーダーの[maspy](https://atcoder.jp/users/maspy)さんのチャンネル。
