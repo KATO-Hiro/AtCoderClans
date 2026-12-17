@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-17
+
+- [#13181](https://github.com/KATO-Hiro/AtCoderClans/pull/13181) - 「[Milestones](../../milestones/brown)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
+    - レーティング400から799まで(茶色)に[Koh19](https://atcoder.jp/users/Koh19)さんの[記事](https://qiita.com/koh_19/items/552e33ecfdde666a25a5)を追加。
+
 ### 2026-12-16
 
 - [#13174](https://github.com/KATO-Hiro/AtCoderClans/pull/13174) - 「[Articles, Blogs, Books and Videos](../../media)」の「[YouTube - チャンネル](../../youtube/channel)」ページに、以下のチャンネルを追加。
