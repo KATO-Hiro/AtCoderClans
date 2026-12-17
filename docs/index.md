@@ -226,6 +226,11 @@
 
     色変記事とは、コンテストの参加者が所定のレーティングに到達した喜びをつづった記事(動画も含む)のことです。
 
+    2026-12-17
+
+    - 「[レーティング400〜799(茶色)](milestones/brown)」ページ
+        - [Koh19](https://atcoder.jp/users/Koh19)さん - [AtCoder入茶しました！](https://qiita.com/koh_19/items/552e33ecfdde666a25a5)
+
     2026-12-15
 
     - 「[レーティング1200〜1599(水色)](milestones/cyan)」ページ
@@ -245,11 +250,6 @@
 
     - 「[レーティング400〜799(茶色)](milestones/brown)」ページ
         - [ssmbc2929bartok](https://atcoder.jp/users/ssmbc2929bartok)さん - [AtCoderで茶色になったボク](https://qiita.com/ssmbc2929_bartok/items/c83ae658d60964e2b3c7)
-
-    2026-12-03
-
-    - 「[レーティング1600〜1999(青色)](milestones/blue)」ページ
-        - [primesosu](https://atcoder.jp/users/primesosu)さん - [初心者が青コーダーになるまで](https://primesosu.hatenablog.com/entry/atcoder-blue-2026)
 
 === "国内外のコンテストサイト"
 
