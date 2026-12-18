@@ -66,6 +66,13 @@ title: ソースコードにバグがないか確認
       <img loading = "lazy" src="../../images/cli/oj.gif" alt="oj">
     </div>
 
+- [toppoun/atc-rs](https://github.com/toppoun/atc-rs) ![GitHub stars](https://img.shields.io/github/stars/toppoun/atc-rs?style=plastic) - コンテスト単位でのソースコードの用意、入出力例のダウンロード、テスト、提出（コンテスト開催中のみ）ができる。
+    - [作者による解説記事](https://qiita.com/toppoun/items/e720a5358f46d24667b7)
+
+    <div align="center">
+      <img loading="lazy" src="../../images/cli/atc_rs.gif" alt="atc rs">
+    </div>
+
 - [yoniha428/atcommand](https://github.com/yoniha428/atcommand) ![GitHub stars](https://img.shields.io/github/stars/yoniha428/atcommand?style=plastic) - 入出力例のダウンロード、テスト、提出（コンテスト開催中のみ）ができる。
 
 ### ヒューリスティック部門
