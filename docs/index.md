@@ -213,6 +213,16 @@
 
 === "コマンドラインツール"
 
+    2026-12-18
+
+    - 「[ソースコードにバグがないか確認](cli/test_tools)」ページ
+        - [toppoun/atc-rs](https://github.com/toppoun/atc-rs) ![GitHub stars](https://img.shields.io/github/stars/toppoun/atc-rs?style=plastic)
+            - [【2027年版】AtCoderの快適なC++開発環境を構築する ～保存するだけで自動テスト～【VS Code】](https://qiita.com/toppoun/items/e720a5358f46d24667b7)
+
+    <div align="center">
+      <img loading="lazy" src="images/cli/atc_rs.gif" alt="demo of atc-rs">
+    </div>
+
     2026-12-06
 
     - 「[ソースコードにバグがないか確認](cli/test_tools)」ページ
