@@ -4,6 +4,12 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-18
+
+- [#13187](https://github.com/KATO-Hiro/AtCoderClans/pull/13187) - [toppoun](https://github.com/toppoun)さんのご紹介で、「[Command Line Tools](../../cli)」の「[ソースコードにバグがないか確認](../../cli/test_tools)」ページに、以下のコマンドラインツールと解説記事を追加。
+    - [toppoun/atc-rs](https://github.com/toppoun/atc-rs) ![GitHub stars](https://img.shields.io/github/stars/toppoun/atc-rs?style=plastic)
+        - [【2027年版】AtCoderの快適なC++開発環境を構築する ～保存するだけで自動テスト～【VS Code】](https://qiita.com/toppoun/items/e720a5358f46d24667b7)
+
 ### 2026-12-17
 
 - [#13181](https://github.com/KATO-Hiro/AtCoderClans/pull/13181) - 「[Milestones](../../milestones/brown)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
