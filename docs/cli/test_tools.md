@@ -66,13 +66,6 @@ title: ソースコードにバグがないか確認
       <img loading = "lazy" src="../../images/cli/oj.gif" alt="oj">
     </div>
 
-- [toppoun/atc-rs](https://github.com/toppoun/atc-rs) ![GitHub stars](https://img.shields.io/github/stars/toppoun/atc-rs?style=plastic) - コンテスト単位でのソースコードの用意、入出力例のダウンロード、テスト、提出（コンテスト開催中のみ）ができる。
-    - [作者による解説記事](https://qiita.com/toppoun/items/e720a5358f46d24667b7)
-
-    <div align="center">
-      <img loading="lazy" src="../../images/cli/atc_rs.gif" alt="atc rs">
-    </div>
-
 - [yoniha428/atcommand](https://github.com/yoniha428/atcommand) ![GitHub stars](https://img.shields.io/github/stars/yoniha428/atcommand?style=plastic) - 入出力例のダウンロード、テスト、提出（コンテスト開催中のみ）ができる。
 
 ### ヒューリスティック部門
@@ -95,6 +88,13 @@ title: ソースコードにバグがないか確認
 
         - (READMEの補足) 初めて利用するときは、[GHCup](https://www.haskell.org/ghcup/#)で Haskell の実行環境を準備し、`install.sh` や `build.sh` を実行する必要があると思われる。
         - [Tatamo/atcoder-cli](https://github.com/Tatamo/atcoder-cli)とサービス名は同じだが、導入方法・使い方・対応言語などが異なる。
+
+- [toppoun/atc-rs](https://github.com/toppoun/atc-rs) ![GitHub stars](https://img.shields.io/github/stars/toppoun/atc-rs?style=plastic) - コンテスト単位でのソースコードの用意、入出力例のダウンロード、テスト、提出（コンテスト開催中のみ）ができる。C++、Python に対応している。
+    - [作者による解説記事](https://qiita.com/toppoun/items/e720a5358f46d24667b7)
+
+    <div align="center">
+      <img loading="lazy" src="../../images/cli/atc_rs.gif" alt="atc rs">
+    </div>
 
 - [AtCoderFriends](https://github.com/nejiko96/at_coder_friends) ![GitHub stars](https://img.shields.io/github/stars/nejiko96/at_coder_friends?style=plastic) - サンプルのテスト・提出が[36言語](https://github.com/nejiko96/at_coder_friends/blob/master/docs/CONFIGURATION.md)に対応している。また、テンプレートコードの生成機能もある（RubyとC++、C#はデフォルトで対応しており、他の言語もプラグインで追加できる）。
 - [Snowchains](https://github.com/qryxip/snowchains) ![GitHub stars](https://img.shields.io/github/stars/qryxip/snowchains?style=plastic) - サンプルケースのテスト、解答コードの提出に加えて、システムテストの取得もできる。C++とRustが利用可能。また、一部の機能を除いて、[Codeforces](https://codeforces.com/)、[yukicoder](https://yukicoder.me/)にも対応している。
