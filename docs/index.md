@@ -236,6 +236,14 @@
 
     色変記事とは、コンテストの参加者が所定のレーティングに到達した喜びをつづった記事(動画も含む)のことです。
 
+    2026-12-19
+
+    - 「[レーティング2000〜2399(黄色)](milestones/yellow)」ページ
+        - [bandai0412](https://atcoder.jp/users/bandai0412)さん - [AtCoder黄色になりました](https://qiita.com/bandai-0412/items/72d309e34143e8701321)
+
+    - 「[レーティング1600〜1999(青色)](milestones/blue)」ページ
+        - [eskrmc](https://atcoder.jp/users/eskrmc)さん - [[AtCoder入青] 機械工学生の競プロ生活 - 2年連続AC](https://qiita.com/eskrmc/items/0f15a1b5ecb66dbdb0a5)
+
     2026-12-17
 
     - 「[レーティング400〜799(茶色)](milestones/brown)」ページ

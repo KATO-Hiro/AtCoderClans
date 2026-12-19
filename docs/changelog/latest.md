@@ -4,6 +4,13 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-19
+
+- [#13193](https://github.com/KATO-Hiro/AtCoderClans/pull/13193) - 「[Milestones](../../milestones/blue)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
+    - レーティング1600から1999まで(青色)に[eskrmc](https://atcoder.jp/users/eskrmc)さんの[記事](https://qiita.com/eskrmc/items/0f15a1b5ecb66dbdb0a5)を追加。
+- [#13192](https://github.com/KATO-Hiro/AtCoderClans/pull/13192) - 「[Milestones](../../milestones/yellow)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
+    - レーティング2000から2399まで(黄色)に[bandai0412](https://atcoder.jp/users/bandai0412)さんの[記事](https://qiita.com/bandai-0412/items/72d309e34143e8701321)を追加。
+
 ### 2026-12-18
 
 - [#13187](https://github.com/KATO-Hiro/AtCoderClans/pull/13187) - [toppoun](https://github.com/toppoun)さんのご紹介で、「[Command Line Tools](../../cli)」の「[ソースコードにバグがないか確認](../../cli/test_tools)」ページに、以下のコマンドラインツールと解説記事を追加。
