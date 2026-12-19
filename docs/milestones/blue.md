@@ -4,6 +4,7 @@ title: レーティング1600〜1999(青色)
 
 ## 2026年
 
+- [[AtCoder入青] 機械工学生の競プロ生活 - 2年連続AC](https://qiita.com/eskrmc/items/0f15a1b5ecb66dbdb0a5) - [eskrmc](https://atcoder.jp/users/eskrmc)さんが、2026年12月16日に公開。
 - [初心者が青コーダーになるまで](https://primesosu.hatenablog.com/entry/atcoder-blue-2026) - [primesosu](https://atcoder.jp/users/primesosu)さんが、2026年12月3日に公開。
 - [AtCoder：RubyとC++と自作ツールで入青した](https://zenn.dev/mnonamer/articles/atcoder-blue) - [MNoNamer](https://atcoder.jp/users/MNoNamer)さんが、2026年11月14日に達成。
 - [ABC482で入青しました！](https://qiita.com/yoniha/items/c5e23c033bf3e09d0f20) - [yoniha](https://atcoder.jp/users/yoniha)さんが、2026年11月10日に公開。
