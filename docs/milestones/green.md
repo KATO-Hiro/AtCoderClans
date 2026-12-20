@@ -116,7 +116,6 @@ title: レーティング800〜1199(緑色)
 
 - [色変記事 AtCoder緑色の教材まとめ](https://zenn.dev/kenzi/articles/3b0a97dce0f59e) - [paddy_ist](https://atcoder.jp/users/paddy_ist)さんが、2022年12月24日に達成。
 - [入緑記事です - みちらからだよー](https://mcr-pro.hatenablog.com/entry/2022/12/20/000000) - [michirakara](https://atcoder.jp/users/michirakara)さんが、2022年12月20日に公開。
-- [本格的に競プロに取り組み始めてから半年で入緑するまで](https://magicode.io/yuforest/articles/e7684fd22e73498eac97dbe78754ee70) - [yuforest](https://atcoder.jp/users/yuforest)さんが、2022年11月26日に達成。
 - [【色変記事】競プロを始めて1年7ヶ月で入緑できました](https://qiita.com/sorachandu/items/65b1159aa1d075854679) - [sorachandu](https://atcoder.jp/users/sorachandu)さんが、2022年11月12日に達成。
 - [機械科学生が1年半かかって入緑した話](https://qiita.com/358_Serori_Dros/items/2db662000ece5aee8b49) - [makaserori](https://atcoder.jp/users/makaserori)さんが、2022年11月5日に達成。
 - [AtCoderで入緑しました](https://qiita.com/RubyLrving/items/b92df84ef9d5132c69c7) - [seim](https://atcoder.jp/users/seim)さんが、2022年10月29日に達成。
@@ -134,7 +133,6 @@ title: レーティング800〜1199(緑色)
 
 ## 2021年
 
-- [約半年かけて緑コーダーになれた32歳の自己紹介](https://magicode.io/bkcocoa/articles/d7f30ea833ec47f9990435c8bcab1f07) - [bk_cocoa](https://atcoder.jp/users/bk_cocoa)さんが、2021年12月11日に達成。
 - [なんで私が緑色に!? ―文系大学生がゼロからプログラミングを始めたら2か月で入緑した件について - しょうがくせいにっき](https://miyako-lolita.hatenablog.com/entry/2021/10/24/120255) - [mya_Lolita](https://atcoder.jp/users/mya_Lolita)さんが、2021年10月23日に達成。
 - [緑コーダーになるまでにやったこと - Zobio's blog](https://zobio.github.io/kyopro/green.html) - [soshin](https://atcoder.jp/users/soshin)さんが、2021年10月2日に達成。
 - [業プロerが入緑した話 - ひたすらに雑記](https://malleroid.hatenablog.com/entry/2021/10/03/142940) - [malleus](https://atcoder.jp/users/malleus)さんが、2021年10月2日に達成。[別記事](https://qiita.com/malleroid/items/1a20d87dd8ddb85c01ba)で、学習方法や学んだアルゴリズム・データ構造が紹介されている。
