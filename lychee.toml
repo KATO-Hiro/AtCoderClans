@@ -23,6 +23,7 @@ exclude = [
   "^https://kenkoooo\\.com/atcoder/",
   "^https://kotlinlang\\.org/",
   "^https://leetcode\\.com/",
+  "^https://magicode\\.io/",
   "^https://medium\\.com/",
   "^https://mojacoder\\.app/",
   "^https://note\\.e-seikatsu\\.info/",
