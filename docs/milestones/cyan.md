@@ -82,7 +82,6 @@ title: レーティング1200〜1599(水色)
 - [AtCoder水色になりました](https://zenn.dev/soshin/articles/28ce9e3eea85d1) - [soshin](https://atcoder.jp/users/soshin)さんが、2023年2月4日に達成。
 - [【色変記事】AtCoder水色までにやったこと](https://qiita.com/yamamotoyuki/items/035a7eda2ab52ea1ec65) - [yamamotoyuki](https://atcoder.jp/users/yamamotoyuki)さんが、2023年1月14日に達成。
 - [AtCoderで水色になったから書いた記事](https://qiita.com/viral_8/items/20a39d023d8090061191) - [viral](https://atcoder.jp/users/viral)さんが、2023年1月7日に達成。
-- [Atcoderで入水しました記事](https://magicode.io/aoblue2547/articles/c4bf29fd934a4d068de0b6d3fb0dbebb) - [ryu150](https://atcoder.jp/users/ryu150)さんが、2023年1月7日に達成。
 
 ## 2022年
 
@@ -92,7 +91,6 @@ title: レーティング1200〜1599(水色)
 - [AtCoderで水色になりました - ma_twのブログ](https://ma-tw.hatenablog.com/entry/2022/11/22/204652) - [ma_tw](https://atcoder.jp/users/ma_tw)さんが、2022年11月19日に達成。
 - [【色変記事】AtCoder水色になるまでにやって良かったこと](https://qiita.com/rapirapi/items/17e161268b67349fa629) - [rapirapi](https://atcoder.jp/users/rapirapi)さんが、2022年10月8日に達成。
 - [【AtCoder 色変記事】PythonでAtCoder水色になりました](https://qiita.com/MoroeTachibana-oh/items/a8dcad981369367ea6fa) - [takumaiq](https://atcoder.jp/users/takumaiq)さんが、2022年10月1日に達成。
-- [13ヶ月で水色コーダーになれた33歳(色変記事その2)](https://magicode.io/bkcocoa/articles/1751562f33f241de90c988cca589c6a3) - [bk_cocoa](https://atcoder.jp/users/bk_cocoa)さんが、2022年8月27日に達成。
 - [AtCoderで水色になりました！ - shuのブログ](https://shu8cream.hatenablog.com/entry/2022/08/21/204030) - [shu8Cream](https://atcoder.jp/users/shu8Cream)さんが、2022年8月6日に達成。
 - [【競プロ】新人SEがAtCoderを始めて水色になった【色変記事】](https://qiita.com/BinomialSheep/items/bdced19c2dc4e6b481ec) - [BinomialSheep](https://atcoder.jp/users/BinomialSheep)さんが、2022年7月23日に達成。
 - [入水記事](https://qiita.com/DrDrpilot/items/281b0f5e38d425c44318) - [Dr_pilot](https://atcoder.jp/users/Dr_pilot)さんが、2022年7月17日に達成。

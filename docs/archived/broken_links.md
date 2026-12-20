@@ -309,6 +309,8 @@ title: リンク切れ
 
 ### 競技プログラミングと就転職
 
+- [就活における競技プログラミング](https://magicode.io/Naoki08/articles/af358537e0d94143be6b07473da4fecb) - 競技プログラミングが就職活動(新卒)の選考フローの各段階において、どの程度有用か筆者の見解を述べた記事。
+    - 確認した日: 2026/12/20
 - [AtCoder Jobsを使って転職しました](https://xkttqm.hatenablog.com/entry/2021/08/04/230000) - IT業界未経験の状態から転職を考えたきっかけ・[AtCoderJobs](https://jobs.atcoder.jp/)を利用した転職活動が紹介されている記事。
     - 確認した日: 2024/01/22
 - [AtCoder純粋培養緑コーダーが転職ACするまで](https://seashellpink-frostywhite.hatenablog.com/entry/2021/03/31/185821) - [riano_](https://atcoder.jp/users/riano_)さんが[AtCoderJobs](https://jobs.atcoder.jp/)を利用してIT業界未経験の状態から転職した経験談を紹介した記事。
@@ -473,6 +475,12 @@ title: リンク切れ
 
 ### レーティング800〜1199(緑色)
 
+- [本格的に競プロに取り組み始めてから半年で入緑するまで](https://magicode.io/yuforest/articles/e7684fd22e73498eac97dbe78754ee70) - [yuforest](https://atcoder.jp/users/yuforest)さんが、2022年11月26日に達成。
+    - 確認した日: 2026/12/20
+
+- [約半年かけて緑コーダーになれた32歳の自己紹介](https://magicode.io/bkcocoa/articles/d7f30ea833ec47f9990435c8bcab1f07) - [bk_cocoa](https://atcoder.jp/users/bk_cocoa)さんが、2021年12月11日に達成。
+    - 確認した日: 2026/12/20
+
 - [AtCoder緑色になりました - カレーちゃんブログ](https://www.currypurin.com/entry/2022/12/03/160204) - [currypurin](https://atcoder.jp/users/currypurin)さんが、2022年11月26日に達成。
     - 確認した日: 2025/11/21
 
@@ -504,6 +512,12 @@ title: リンク切れ
     - 確認した日: 2022/01/19
 
 ### レーティング1200〜1599(水色)
+
+- [Atcoderで入水しました記事](https://magicode.io/aoblue2547/articles/c4bf29fd934a4d068de0b6d3fb0dbebb) - [ryu150](https://atcoder.jp/users/ryu150)さんが、2023年1月7日に達成。
+    - 確認した日: 2026/12/20
+
+- [13ヶ月で水色コーダーになれた33歳(色変記事その2)](https://magicode.io/bkcocoa/articles/1751562f33f241de90c988cca589c6a3) - [bk_cocoa](https://atcoder.jp/users/bk_cocoa)さんが、2022年8月27日に達成。
+    - 確認した日: 2026/12/20
 
 - [【色変】AtCoder水色になりました！ - Den3-芝浦工業大学電子計算機研究会](http://den3.net/activity_diary/2021/10/31/5072/) - [Kyo_s_s](https://atcoder.jp/users/Kyo_s_s)さんが、2021年10月30日に達成。
     - 確認した日: 2026/10/21
@@ -557,6 +571,9 @@ title: リンク切れ
     - 確認した日: 2022/02/03
 
 ### レーティング1600〜1999(青色)
+
+- [入青したので ABC と色の話を書きたい](https://magicode.io/MichaelChick/articles/8a431b85781e4f839116ca59521acc0d) - [MichaelChick](https://atcoder.jp/users/MichaelChick)さんが、2023年1月21日に達成。
+    - 確認した日: 2026/12/20
 
 - [Atcoderで青色になりました - ぬるからの雑記帳](https://nullkara.jp/2021/02/28/atcoder_toblue/) - [nullkara_](https://atcoder.jp/users/nullkara_)さんが、2021年2月27日に達成。
     - 確認した日: 2026/11/04
