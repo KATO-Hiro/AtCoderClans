@@ -113,6 +113,15 @@
 
 === "Webアプリ・Webサイト"
 
+    2026-12-20
+
+    - 「[ライバルを探す・競う](web_app/rivals)」ページ
+        - [AtLeague](https://atleague.ikneg.com/)
+
+    <div align="center">
+      <img loading="lazy" src="images/web_app/atleague.png" alt="atleague">
+    </div>
+
     2026-12-13
 
     - 「[コンテストに関する統計情報](web_app/statistics)」ページ
@@ -143,24 +152,6 @@
       <img loading="lazy" src="images/web_app/chokudai_shooter.png" alt="chokud ai">
     </div>
 
-    2026-12-05
-
-    - 「[問題を解く](web_app/solve_problems)」ページ
-        - [NoviSteps Grade Filter](https://greasyfork.org/ja/scripts/608897-novisteps-grade-filter)
-
-    <div align="center">
-      <img loading="lazy" src="images/userscript/novisteps_grade_filter.png" alt="novisteps grade filter">
-    </div>
-
-    2026-12-04
-
-    - 「[コンテストに関する統計情報](web_app/statistics)」ページ
-        - [AtCoder Journey](https://atcoder-journey.manabeai.com)
-
-    <div align="center">
-      <img loading="lazy" src="images/web_app/atcoder_journey.png" alt="atcoder journey">
-    </div>
-
 === "ユーザスクリプト"
 
     2026-12-08
@@ -170,15 +161,6 @@
 
     <div align="center">
       <img loading="lazy" src="images/userscript/cp_toolkit.png" alt="cp toolkit">
-    </div>
-
-    2026-12-05
-
-    - 「[問題を解く](user_scripts/solve_problems)」ページ
-        - [NoviSteps Grade Filter](https://greasyfork.org/ja/scripts/608897-novisteps-grade-filter)
-
-    <div align="center">
-      <img loading="lazy" src="images/userscript/novisteps_grade_filter.png" alt="novisteps grade filter">
     </div>
 
 === "記事"
@@ -199,11 +181,6 @@
     - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
         - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年12月8日時点)](https://x.com/atcoder/status/2130109494994833421)
 
-    2026-12-06
-
-    - 「[部活・サークル・同好会・オンサイトイベントに参加する](articles/club_activities)」ページ
-        - [Do'er](https://x.com/du_doer)
-
 === "動画"
 
     2026-12-16
@@ -221,15 +198,6 @@
 
     <div align="center">
       <img loading="lazy" src="images/cli/atc_rs.gif" alt="demo of atc-rs">
-    </div>
-
-    2026-12-06
-
-    - 「[ソースコードにバグがないか確認](cli/test_tools)」ページ
-        - [hina-kura49/acrun](https://hina-kura49.github.io/acrun/) ![GitHub stars](https://img.shields.io/github/stars/hina-kura49/acrun?style=plastic)
-
-    <div align="center">
-      <img loading="lazy" src="images/cli/acrun.gif" alt="demo of acrun">
     </div>
 
 === "色変記事"
@@ -280,6 +248,15 @@
 
     諸事情により事実上開発・提供が終了した(と思われる)サービス・ツールなどに対して、感謝や敬意を表するため掲載しています。
 
+    2026-12-20
+
+    - 就活における競技プログラミング
+    - 本格的に競プロに取り組み始めてから半年で入緑するまで
+    - 約半年かけて緑コーダーになれた32歳の自己紹介
+    - Atcoderで入水しました記事
+    - 13ヶ月で水色コーダーになれた33歳(色変記事その2)
+    - 入青したので ABC と色の話を書きたい
+
     2026-12-10
 
     - 競プロerのための群論 (swapと順列と対称群)
@@ -290,10 +267,6 @@
 
     - AtCoder Highlighter
     - AtCoder Markdown Copier
-
-    2026-12-05
-
-    - Next-AC
 
 ## AtCoder公式グッズを購入する
 

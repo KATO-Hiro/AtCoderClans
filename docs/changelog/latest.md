@@ -4,6 +4,12 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-20
+
+- [#13198](https://github.com/KATO-Hiro/AtCoderClans/pull/13198) - 「[Web apps and sites](../../web_app)」の「[ライバルを探す・競う](../../web_app/rivals)」ページに、以下のWebサービスを追加。
+    - [AtLeague](https://atleague.ikneg.com/)
+- [#13197](https://github.com/KATO-Hiro/AtCoderClans/pull/13197) - (破壊的な変更) リンク切れの記事を「[Archives](../../archived)」ページに移動。
+
 ### 2026-12-19
 
 - [#13193](https://github.com/KATO-Hiro/AtCoderClans/pull/13193) - 「[Milestones](../../milestones/blue)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
