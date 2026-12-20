@@ -27,3 +27,9 @@ title: ライバルを探す・競う
     <div align="center">
       <img loading = "lazy" src="../../images/web_app/atcoder_janken_2nd.png" alt="atcoder janken 2nd">
     </div>
+
+- [AtLeague](https://atleague.ikneg.com/) - コンテストの参加履歴と指定したルールに基づき、順位や成績を比較できる。
+
+    <div align="center">
+      <img loading="lazy" src="../../images/web_app/atleague.png" alt="atleague">
+    </div>
