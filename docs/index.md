@@ -165,6 +165,11 @@
 
 === "記事"
 
+    2026-12-21
+
+    - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
+        - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年12月21日時点)](https://x.com/atcoder/status/2134831565834535184)
+
     2026-12-14
 
     - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
@@ -231,11 +236,6 @@
 
     - 「[レーティング400〜799(茶色)](milestones/brown)」ページ
         - [Ruby1031](https://qiita.com/Ruby1031)さん - [AtCoderで入茶した！](https://qiita.com/Ruby1031/items/9d6df9f2e618c5ea66ce)
-
-    2026-12-07
-
-    - 「[レーティング400〜799(茶色)](milestones/brown)」ページ
-        - [ssmbc2929bartok](https://atcoder.jp/users/ssmbc2929bartok)さん - [AtCoderで茶色になったボク](https://qiita.com/ssmbc2929_bartok/items/c83ae658d60964e2b3c7)
 
 === "国内外のコンテストサイト"
 
