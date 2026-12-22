@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-22
+
+- [#13210](https://github.com/KATO-Hiro/AtCoderClans/pull/13210) - 「[Articles, Blogs, Books and Videos](../../media)」の「[問題を作成・出題する](../../articles/for_writers)」ページに、以下の記事を追加。
+    - [【コンテスト開催記】AtCoder Grand Contest 080](https://milkcoffee.hatenablog.jp/entry/2026/12/15/212804)
+
 ### 2026-12-21
 
 - [#13204](https://github.com/KATO-Hiro/AtCoderClans/pull/13204) - 「[Articles, Blogs, Books and Videos](../../media)」の「[コンテストに関する統計情報を見る](../../articles/view_scores)」ページに、以下のポストを追加。
