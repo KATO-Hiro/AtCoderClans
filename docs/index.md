@@ -165,6 +165,11 @@
 
 === "記事"
 
+    2026-12-22
+
+    - 「[問題を作成・出題する](articles/for_writers)」ページ
+        - [【コンテスト開催記】AtCoder Grand Contest 080](https://milkcoffee.hatenablog.jp/entry/2026/12/15/212804)
+
     2026-12-21
 
     - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
