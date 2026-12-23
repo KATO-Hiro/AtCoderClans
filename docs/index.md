@@ -214,6 +214,11 @@
 
     色変記事とは、コンテストの参加者が所定のレーティングに到達した喜びをつづった記事(動画も含む)のことです。
 
+    2026-12-23
+
+    - 「[レーティング400〜799(茶色)](milestones/brown)」ページ
+        - [AtogawaConan](https://atcoder.jp/users/AtogawaConan)さん - [私、Conが入茶！！（初4冠緑pf)](https://qiita.com/Yupyee/items/44fd9c8d2b87e816f4ae)
+
     2026-12-19
 
     - 「[レーティング2000〜2399(黄色)](milestones/yellow)」ページ
