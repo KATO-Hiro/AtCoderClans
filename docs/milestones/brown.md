@@ -4,6 +4,7 @@ title: レーティング400〜799(茶色)
 
 ## 2026年
 
+- [私、Conが入茶！！（初4冠緑pf)](https://qiita.com/Yupyee/items/44fd9c8d2b87e816f4ae) - [AtogawaConan](https://atcoder.jp/users/AtogawaConan)さんが、2026年12月20日に達成。
 - [AtCoder入茶しました！](https://qiita.com/koh_19/items/552e33ecfdde666a25a5) - [Koh19](https://atcoder.jp/users/Koh19)さんが、2026年12月12日に達成。
 - [AtCoderで入茶した！](https://qiita.com/Ruby1031/items/9d6df9f2e618c5ea66ce) - [Ruby1031](https://qiita.com/Ruby1031)さんが、2026年12月8日に公開。
 - [AtCoderで茶色になったボク](https://qiita.com/ssmbc2929_bartok/items/c83ae658d60964e2b3c7) - [ssmbc2929bartok](https://atcoder.jp/users/ssmbc2929bartok)さんが、2026年12月7日に公開。
