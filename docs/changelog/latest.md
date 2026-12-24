@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-24
+
+- [#13218](https://github.com/KATO-Hiro/AtCoderClans/pull/13218) - (破壊的な変更) 「[Change Log](../latest)」ページの2026年11月分を月別のアーカイブに移動。
+    - [November, 2026](../2026_11)
+
 ### 2026-12-23
 
 - [#13215](https://github.com/KATO-Hiro/AtCoderClans/pull/13215) - 「[Milestones](../../milestones/brown)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
