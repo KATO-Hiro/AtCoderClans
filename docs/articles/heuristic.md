@@ -34,6 +34,7 @@ title: ヒューリスティック問題を解く
 
 - [直感でわかる、ヒューリスティック問題の羅針盤 ～貪欲法から山登り法まで～](https://qiita.com/square1001/items/84604f79f55ff10d99b0) - ヒューリスティック型コンテストの代表的な手法である貪欲法と山登り法を解説した記事。手計算で問題を解きながら、自分の直感で考え、プログラムとして実装できることの重要性が示されている。
 - [Introduction to Heuristics Contest 解説](https://img.atcoder.jp/intro-heuristics/editorial.pdf) - [Introduction to Heuristics Contest](https://atcoder.jp/contests/intro-heuristics)で出題されたスケジューリング問題を題材に、問題に対する取り組み方と典型的な手法が紹介されている。サンプルコードは、Rustで実装されている。
+- [競プロはKaggleの役に立つ](https://qiita.com/milkcoffee/items/3e43cc3beb3b0d2a2e1e) - 競技プログラミングの経験が活かせる Kaggle コンペティションの問題が紹介されている。
 
 ### 最初の解法を思いつくには?
 
