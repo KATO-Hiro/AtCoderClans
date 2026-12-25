@@ -165,6 +165,11 @@
 
 === "記事"
 
+    2026-12-25
+
+    - 「[ヒューリスティック問題を解く](articles/heuristic)」ページ
+        - [競プロはKaggleの役に立つ](https://qiita.com/milkcoffee/items/3e43cc3beb3b0d2a2e1e)
+
     2026-12-22
 
     - 「[問題を作成・出題する](articles/for_writers)」ページ
