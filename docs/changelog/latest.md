@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-25
+
+- [#13221](https://github.com/KATO-Hiro/AtCoderClans/pull/13221) - 「[Articles, Blogs, Books and Videos](../../media)」の「[ヒューリスティック問題を解く](../../articles/heuristic)」ページに、以下の記事を追加。
+    - [競プロはKaggleの役に立つ](https://qiita.com/milkcoffee/items/3e43cc3beb3b0d2a2e1e)
+
 ### 2026-12-24
 
 - [#13218](https://github.com/KATO-Hiro/AtCoderClans/pull/13218) - (破壊的な変更) 「[Change Log](../latest)」ページの2026年11月分を月別のアーカイブに移動。
