@@ -16,3 +16,9 @@ title: 機械学習系コンテスト
 
 - [Weekly Kaggle News](https://weeklykagglenews.substack.com) - データ分析コンペティションの話題を日本語で毎週金曜に配信してくれる。
     - [Everyday Kaggle News](https://upura.github.io/everyday-kaggle-news/) - [Kaggle](https://www.kaggle.com/)の非公式リンク集。
+
+### 1年をふりかえる
+
+#### 2026年
+
+- [Kaggle Advent Calendar 2026](https://qiita.com/advent-calendar/2026/kaggle) - 機械学習コンペティションに関連する話題を扱ったアドベントカレンダー。
