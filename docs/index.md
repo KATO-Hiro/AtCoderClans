@@ -55,7 +55,7 @@
 #### 利用規約・プライバシーポリシー
 
 - [AtCoderにおける提出ソースコードのAI事業者向け販売と、それに伴う利用規約・プライバシーポリシー変更についてのお知らせ](https://atcoder.jp/posts/opt-out-notify-jp) - 2026年8月からAI学習用データ販売事業の開始と、これに伴う規約や設定変更（任意）に関するお知らせです。
-    - [AtCoder Datasets](https://datasets.atcoder.jp/) - （準備中）同事業の公式サイト
+    - [AtCoder Datasets](https://datasets.atcoder.jp/) - 同事業の公式サイト
 
 #### 公式コンテストの日時を確認
 
@@ -105,12 +105,6 @@
 
 直近1〜2週間の更新状況を掲載しています(ベータ版)。
 
-=== "ホーム"
-
-    2026-12-09
-
-    - [レート再計算について](https://atcoder.jp/posts/zy46m0)
-
 === "Webアプリ・Webサイト"
 
     2026-12-20
@@ -126,42 +120,6 @@
 
     - 「[コンテストに関する統計情報](web_app/statistics)」ページ
         - [AtCoder JourneyでAtCoderと共に歩んだ日々を振り返ろう](https://manabeai.com/posts/atcoder-journey)
-
-    2026-12-12
-
-    - 「[コンテストに関する統計情報](web_app/statistics)」ページ
-        - [AtCoder Writer Analysis](https://pqalgo.github.io/atcoder-writer-analysis/)
-
-    <div align="center">
-      <img loading="lazy" src="images/web_app/atcoder_writer_analysis.png" alt="atcoder writer analysis">
-    </div>
-
-    2026-12-09
-
-    - 「[コンテストの成績に関連するサービス](web_app/services_using_scores)」ページ
-        - [AtCoder レート再計算シミュレーター](https://frostflower753.github.io/rating-recalculation-estimator/)
-
-    <div align="center">
-      <img loading="lazy" src="images/web_app/rating_recalculation_estimator.png" alt="rating recalculation estimator">
-    </div>
-
-    - 「[クイズ・ゲーム・ネタアプリ](web_app/quiz_and_game)」ページ
-        - [chokud.ai](https://chokud.ai/index.html)
-
-    <div align="center">
-      <img loading="lazy" src="images/web_app/chokudai_shooter.png" alt="chokud ai">
-    </div>
-
-=== "ユーザスクリプト"
-
-    2026-12-08
-
-    - 「[複数の機能をまとめて導入](user_scripts/multi_purpose)」ページ
-        - [CP Toolkit](https://greasyfork.org/ja/scripts/603262-cp-toolkit)
-
-    <div align="center">
-      <img loading="lazy" src="images/userscript/cp_toolkit.png" alt="cp toolkit">
-    </div>
 
 === "記事"
 
@@ -190,11 +148,6 @@
     - 「[コードを書くための環境構築を行う](articles/development_env)」ページ
         - [ばるとーく流競技プログラミング環境を構築してみた話](https://qiita.com/ssmbc2929_bartok/items/d692e9ceb801fe1f0b5e)
             - [ssmbc2929bartok/cp-env](https://github.com/ssmbc2929bartok/cp-env) ![GitHub Repo stars](https://img.shields.io/github/stars/ssmbc2929bartok/cp-env?style=plastic)
-
-    2026-12-09
-
-    - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
-        - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年12月8日時点)](https://x.com/atcoder/status/2130109494994833421)
 
 === "動画"
 
@@ -242,22 +195,12 @@
     - 「[レーティング1200〜1599(水色)](milestones/cyan)」ページ
         - [satomshr](https://atcoder.jp/users/satomshr)さん - [【色変記事】AtCoder で水色になりました](https://qiita.com/satomshr/items/af7abfa65757665ec7b4)
 
-    2026-12-11
-
-    - 「[レーティング800〜1199(緑色)](milestones/green)」ページ
-        - [Ikupika](https://atcoder.jp/users/Ikupika)さん - [緑になったよ](https://qiita.com/Ikupika/items/bce04256f002630b7c73)
-
-    2026-12-10
-
-    - 「[レーティング400〜799(茶色)](milestones/brown)」ページ
-        - [Ruby1031](https://qiita.com/Ruby1031)さん - [AtCoderで入茶した！](https://qiita.com/Ruby1031/items/9d6df9f2e618c5ea66ce)
-
 === "国内外のコンテストサイト"
 
-    2026-12-09
+    2026-12-26
 
-    - 「[ICPC (国際大学対抗プログラミングコンテスト)](related_contest_sites/icpc)」ページ
-        - [ICPC Yokohama Regional 2026 参加記 yoniha視点](https://qiita.com/yoniha/items/22e211cbb3d6115f251e)
+    - 「[機械学習系コンテスト](related_contest_sites/machine_learning)」ページ
+        - [Kaggle Advent Calendar 2026](https://qiita.com/advent-calendar/2026/kaggle)
 
 === "アーカイブス"
 
@@ -271,17 +214,6 @@
     - Atcoderで入水しました記事
     - 13ヶ月で水色コーダーになれた33歳(色変記事その2)
     - 入青したので ABC と色の話を書きたい
-
-    2026-12-10
-
-    - 競プロerのための群論 (swapと順列と対称群)
-    - くそなぞなぞ青色になるまでにやったこと - little star's memory
-    - Bitbucket - camypaper
-
-    2026-12-08
-
-    - AtCoder Highlighter
-    - AtCoder Markdown Copier
 
 ## AtCoder公式グッズを購入する
 

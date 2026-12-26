@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-26
+
+- [#13224](https://github.com/KATO-Hiro/AtCoderClans/pull/13224) - 「[Related Contest Sites](../../related_contest_sites)」の「[機械学習系コンテスト](../../related_contest_sites/machine_learning)」ページに、以下のAdvent Calendarを追加。
+    - [Kaggle Advent Calendar 2026](https://qiita.com/advent-calendar/2026/kaggle)
+
 ### 2026-12-25
 
 - [#13221](https://github.com/KATO-Hiro/AtCoderClans/pull/13221) - 「[Articles, Blogs, Books and Videos](../../media)」の「[ヒューリスティック問題を解く](../../articles/heuristic)」ページに、以下の記事を追加。
