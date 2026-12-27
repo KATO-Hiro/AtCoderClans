@@ -116,11 +116,6 @@
       <img loading="lazy" src="images/web_app/atleague.png" alt="atleague">
     </div>
 
-    2026-12-13
-
-    - 「[コンテストに関する統計情報](web_app/statistics)」ページ
-        - [AtCoder JourneyでAtCoderと共に歩んだ日々を振り返ろう](https://manabeai.com/posts/atcoder-journey)
-
 === "記事"
 
     2026-12-25
@@ -143,11 +138,13 @@
     - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
         - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年12月14日時点)](https://x.com/atcoder/status/2132380371660738803)
 
-    2026-12-13
+=== "ブログ"
+    アルゴリズム部門・ヒューリスティック部門におけるランキング上位の日本人ユーザのブログをまとめています(順不同)。
 
-    - 「[コードを書くための環境構築を行う](articles/development_env)」ページ
-        - [ばるとーく流競技プログラミング環境を構築してみた話](https://qiita.com/ssmbc2929_bartok/items/d692e9ceb801fe1f0b5e)
-            - [ssmbc2929bartok/cp-env](https://github.com/ssmbc2929bartok/cp-env) ![GitHub Repo stars](https://img.shields.io/github/stars/ssmbc2929bartok/cp-env?style=plastic)
+    2026-12-27
+
+    - 「[ヒューリスティック部門 - C++](blogs/heuristic/cpp)」ページ
+        - [tau0529](https://atcoder.jp/users/tau0529?contestType=heuristic)さん - [note](https://note.com/tau0529/)
 
 === "動画"
 
