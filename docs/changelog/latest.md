@@ -4,6 +4,10 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-27
+
+- [#13228](https://github.com/KATO-Hiro/AtCoderClans/pull/13228) - 「[Articles, Blogs, Books and Videos](../../media)」の「[ブログ](../../blogs)」ページにおけるヒューリスティック部門において、最高レーティングが2000〜に到達したユーザのブログを追加。
+
 ### 2026-12-26
 
 - [#13224](https://github.com/KATO-Hiro/AtCoderClans/pull/13224) - 「[Related Contest Sites](../../related_contest_sites)」の「[機械学習系コンテスト](../../related_contest_sites/machine_learning)」ページに、以下のAdvent Calendarを追加。
