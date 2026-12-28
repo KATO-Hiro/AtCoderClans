@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-28
+
+- [#13234](https://github.com/KATO-Hiro/AtCoderClans/pull/13234) - 「[Articles, Blogs, Books and Videos](../../media)」の「[1年をふりかえる](../../articles/look_back_on_past)」ページに、以下のポストを追加。
+    - [競プロ界隈の新語・流行語2026](https://x.com/tomerun/status/2137496799137104077)
+
 ### 2026-12-27
 
 - [#13228](https://github.com/KATO-Hiro/AtCoderClans/pull/13228) - 「[Articles, Blogs, Books and Videos](../../media)」の「[ブログ](../../blogs)」ページにおけるヒューリスティック部門において、最高レーティングが2000〜に到達したユーザのブログを追加。
