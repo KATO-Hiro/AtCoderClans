@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-29
+
+- [#13239](https://github.com/KATO-Hiro/AtCoderClans/pull/13239) - 「[Milestones](../../milestones/green)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
+    - レーティング800から1199まで(緑色)に[Nekozuki0509](https://atcoder.jp/users/Nekozuki0509)さんの[記事](https://qiita.com/hovenia-azedarach/items/d8d04677ffb7007a3f58)を追加。
+
 ### 2026-12-28
 
 - [#13234](https://github.com/KATO-Hiro/AtCoderClans/pull/13234) - 「[Articles, Blogs, Books and Videos](../../media)」の「[1年をふりかえる](../../articles/look_back_on_past)」ページに、以下のポストを追加。
