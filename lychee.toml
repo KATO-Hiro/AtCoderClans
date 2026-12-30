@@ -45,6 +45,7 @@ exclude = [
   "^https://www\\.estie\\.jp/",
   "^https://www\\.kaggle\\.com/",
   "^https://www\\.topcoder\\.com/",
+  "^https://www\\.wantedly\\.com/",
   "^https://x\\.com/",
   # Local development server
   "^http://localhost",
