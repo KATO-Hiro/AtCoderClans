@@ -4,6 +4,15 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-30
+
+- [#13247](https://github.com/KATO-Hiro/AtCoderClans/pull/13247) - 「[Libraries and Snippets](../../libraries)」の「[C++](../../libraries/cpp)」ページに、C++で実装されたライブラリを追加。
+    - [C++ 版 SortedSet](https://github.com/tatyam-prime/SortedSet/tree/main/cpp)
+- [#13246](https://github.com/KATO-Hiro/AtCoderClans/pull/13246) - 「[Related Contest Sites](../../related_contest_sites)」の「[Codeforces](../../related_contest_sites/codeforces)」ページに、以下のWebサービスを追加。
+    - [Coder Stats Card](https://coderstatscard.vercel.app/)
+- [#13243](https://github.com/KATO-Hiro/AtCoderClans/pull/13243) - 「[Milestones](../../milestones/cyan)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。
+    - レーティング1200から1599まで(水色)に[yakiringo](https://atcoder.jp/users/yakiringo)さんの[記事](https://rino-program.github.io/WEBHub/atcrate/nyusuirepo)を追加。
+
 ### 2026-12-29
 
 - [#13239](https://github.com/KATO-Hiro/AtCoderClans/pull/13239) - 「[Milestones](../../milestones/green)」ページに、「レーティングの節目に到達した喜びをつづった記事」を掲載。

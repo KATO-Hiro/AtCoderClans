@@ -138,11 +138,6 @@
     - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
         - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年12月21日時点)](https://x.com/atcoder/status/2134831565834535184)
 
-    2026-12-14
-
-    - 「[コンテストに関する統計情報を見る](articles/view_scores)」ページ
-        - [AtCoder Junior League 2026 Winter - 学校ランキング (2026年12月14日時点)](https://x.com/atcoder/status/2132380371660738803)
-
 === "ブログ"
     アルゴリズム部門・ヒューリスティック部門におけるランキング上位の日本人ユーザのブログをまとめています(順不同)。
 
@@ -151,12 +146,12 @@
     - 「[ヒューリスティック部門 - C++](blogs/heuristic/cpp)」ページ
         - [tau0529](https://atcoder.jp/users/tau0529?contestType=heuristic)さん - [note](https://note.com/tau0529/)
 
-=== "動画"
+=== "ライブラリ・スニペット"
 
-    2026-12-16
+    2026-12-30
 
-    - 「[YouTube - チャンネル](youtube/channel)」ページ
-        - [cled0328](https://www.youtube.com/playlist?list=PLNCf1gLeYTxU)
+    - 「[C++](libraries/cpp)」ページ
+        - [C++ 版 SortedSet](https://github.com/tatyam-prime/SortedSet/tree/main/cpp)
 
 === "コマンドラインツール"
 
@@ -173,6 +168,11 @@
 === "色変記事"
 
     色変記事とは、コンテストの参加者が所定のレーティングに到達した喜びをつづった記事(動画も含む)のことです。
+
+    2026-12-30
+
+    - 「[レーティング1200〜1599(水色)](milestones/cyan)」ページ
+        - [yakiringo](https://atcoder.jp/users/yakiringo)さん - [水色（1215）到達までの成長軌跡と全提出AC精密分析](https://rino-program.github.io/WEBHub/atcrate/nyusuirepo)
 
     2026-12-29
 
@@ -197,12 +197,16 @@
     - 「[レーティング400〜799(茶色)](milestones/brown)」ページ
         - [Koh19](https://atcoder.jp/users/Koh19)さん - [AtCoder入茶しました！](https://qiita.com/koh_19/items/552e33ecfdde666a25a5)
 
-    2026-12-15
-
-    - 「[レーティング1200〜1599(水色)](milestones/cyan)」ページ
-        - [satomshr](https://atcoder.jp/users/satomshr)さん - [【色変記事】AtCoder で水色になりました](https://qiita.com/satomshr/items/af7abfa65757665ec7b4)
-
 === "国内外のコンテストサイト"
+
+    2026-12-30
+
+    - 「[Codeforces](related_contest_sites/codeforces)」ページ
+        - [Coder Stats Card](https://coderstatscard.vercel.app/)
+
+    <div align="center">
+      <img loading="lazy" src="images/related_contest_sites/codeforces/coder_stats_card.png" alt="coder stats card">
+    </div>
 
     2026-12-26
 
