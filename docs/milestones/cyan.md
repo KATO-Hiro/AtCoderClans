@@ -4,6 +4,7 @@ title: レーティング1200〜1599(水色)
 
 ## 2026年
 
+- [水色（1215）到達までの成長軌跡と全提出AC精密分析](https://rino-program.github.io/WEBHub/atcrate/nyusuirepo) - [yakiringo](https://atcoder.jp/users/yakiringo)さんが、2026年12月26日に達成。
 - [【色変記事】AtCoder で水色になりました](https://qiita.com/satomshr/items/af7abfa65757665ec7b4) - [satomshr](https://atcoder.jp/users/satomshr)さんが、2026年12月5日に達成。
 - [【色変記事】AtCoder初めてから2年で水色になりました](https://qiita.com/monerinngu0/items/0aec4b7ba7762475bfc4) - [monerinngu](https://atcoder.jp/users/monerinngu)さんが、2026年11月21日に達成。
 - [AtCoder を始めて 7 年で水色コーダーになりました！](https://qiita.com/NAVYSHUNTA/items/cbd7a9fe4c57a1327737) - [shunta](https://atcoder.jp/users/shunta)さんが、2026年9月6日に達成。
