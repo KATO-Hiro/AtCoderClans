@@ -42,6 +42,7 @@ title: C&#43;&#43;
 - [Tamiji153/libraries](https://github.com/Tamiji153/libraries) ![GitHub Repo stars](https://img.shields.io/github/stars/Tamiji153/libraries?style=plastic) - [Tamiji](https://atcoder.jp/users/Tamiji)さんのライブラリ。
 - [tatyam-prime/ICPC_notebook](https://github.com/tatyam-prime/ICPC_notebook) ![GitHub Repo stars](https://img.shields.io/github/stars/tatyam-prime/ICPC_notebook?style=plastic) - 国際大学対抗プログラミングコンテスト（ICPC）用ライブラリのテンプレート。
 - [tatyam-prime/kyopro_library](https://github.com/tatyam-prime/kyopro_library) ![GitHub stars](https://img.shields.io/github/stars/tatyam-prime/kyopro_library?style=plastic) - [tatyam](https://atcoder.jp/users/tatyam)さんのライブラリ。
+    - [C++ 版 SortedSet](https://github.com/tatyam-prime/SortedSet/tree/main/cpp) - 記事「[Pythonでstd::setの代替物を作った](https://qiita.com/tatyam/items/492c70ac4c955c055602)」の内容がC++で再実装されている。
     - [tatyam-prime/bitset_avx512.cpp](https://gist.github.com/tatyam-prime/00267996616494dc14feb9136c7570d7) - AtCoder、QOJなどで利用できる高速なBitSet。
 - [UScuber/Algorithm-Library](https://github.com/UScuber/Algorithm-Library) ![GitHub stars](https://img.shields.io/github/stars/UScuber/Algorithm-Library?style=plastic) - [US_cube](https://atcoder.jp/users/US_cube)さんのライブラリ。
 - [windows-server-2003/quick_floyd_warshall](https://github.com/windows-server-2003/quick_floyd_warshall) ![GitHub Repo stars](https://img.shields.io/github/stars/windows-server-2003/quick_floyd_warshall?style=plastic) - [QCFium](https://atcoder.jp/users/QCFium)さんのライブラリ。Floyd-Warshallアルゴリズムの大幅な高速化が図られている。
