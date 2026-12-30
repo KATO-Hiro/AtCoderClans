@@ -55,6 +55,12 @@ title: Codeforces
 
 #### 統計情報を見る
 
+- [Coder Stats Card](https://coderstatscard.vercel.app/) - 任意のユーザのレーティングやその推移、コントリビューション数、フレンド数などの統計情報をREADMEに表示できる。[AtCoder](https://atcoder.jp/)をはじめとする複数のコンテストサイトにも対応している。
+
+    <div align="center">
+      <img loading="lazy" src="../../images/related_contest_sites/codeforces/coder_stats_card.png" alt="coder stats card">
+    </div>
+
 - [Codeforces Readme Stats](https://codeforces-readme-stats.vercel.app/) - 任意のユーザのレーティング（現在・最高）、提出数、コントリビューション数、フレンド数などをREADMEに表示できる。
 
     <div align="center">
