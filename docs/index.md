@@ -192,12 +192,16 @@
     - 「[レーティング1600〜1999(青色)](milestones/blue)」ページ
         - [eskrmc](https://atcoder.jp/users/eskrmc)さん - [[AtCoder入青] 機械工学生の競プロ生活 - 2年連続AC](https://qiita.com/eskrmc/items/0f15a1b5ecb66dbdb0a5)
 
-    2026-12-17
-
-    - 「[レーティング400〜799(茶色)](milestones/brown)」ページ
-        - [Koh19](https://atcoder.jp/users/Koh19)さん - [AtCoder入茶しました！](https://qiita.com/koh_19/items/552e33ecfdde666a25a5)
-
 === "国内外のコンテストサイト"
+
+    2026-12-31
+
+    - 「[パズル・クイズ系コンテスト](related_contest_sites/puzzle_quiz)」ページ
+        - [Spaghetti Network](https://spa-net.com/)
+
+    <div align="center">
+      <img loading="lazy" src="images/related_contest_sites/spaghetti_network/spaghetti_network.png" alt="spaghetti network">
+    </div>
 
     2026-12-30
 

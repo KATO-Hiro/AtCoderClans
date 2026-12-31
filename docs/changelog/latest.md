@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2026-12-31
+
+- [#13250](https://github.com/KATO-Hiro/AtCoderClans/pull/13250) - 「[Related Contest Sites](../../related_contest_sites)」の「[パズル・クイズ系コンテスト](../../related_contest_sites/puzzle_quiz)」ページに、以下のWebサービスを追加。
+    - [Spaghetti Network](https://spa-net.com/)
+
 ### 2026-12-30
 
 - [#13247](https://github.com/KATO-Hiro/AtCoderClans/pull/13247) - 「[Libraries and Snippets](../../libraries)」の「[C++](../../libraries/cpp)」ページに、C++で実装されたライブラリを追加。
