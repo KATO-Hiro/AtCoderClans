@@ -54,3 +54,11 @@ title: パズル・クイズ系コンテスト
     <div align="center">
       <img loading = "lazy" src="../../images/related_contest_sites/shitforces/shitforces.png" alt="shitforces">
     </div>
+
+## Spaghetti Network
+
+- [Spaghetti Network](https://spa-net.com/) - ルールに基づいてネットワークを組み立てて、与えられた計算（足し算、掛け算、最大公約数、フィボナッチ数など）を実現するパズル。
+
+    <div align="center">
+      <img loading="lazy" src="../../images/related_contest_sites/spaghetti_network/spaghetti_network.png" alt="spaghetti network">
+    </div>
