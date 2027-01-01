@@ -4,6 +4,14 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2027-01-01
+
+- [#13258](https://github.com/KATO-Hiro/AtCoderClans/pull/13258) - 「[Command Line Tools](../../cli)」の「[ソースコードにバグがないか確認](../../cli/test_tools)」ページに、以下のコマンドラインツールを追加。
+    - [AHC-Plaza](https://github.com/taigatappuri/AHC-Plaza) ![GitHub Repo stars](https://img.shields.io/github/stars/taigatappuri/AHC-Plaza?style=plastic)
+- [#13257](https://github.com/KATO-Hiro/AtCoderClans/pull/13257) - (破壊的な変更) 提供が終了したWebサービスと関連するユーザスクリプトを「[Archives](../../archived)」ページに移動。
+    - MojaCoder
+    - MojaCoder Submission User Colorizer (by AtCoder Rating)
+
 ### 2026-12-31
 
 - [#13250](https://github.com/KATO-Hiro/AtCoderClans/pull/13250) - 「[Related Contest Sites](../../related_contest_sites)」の「[パズル・クイズ系コンテスト](../../related_contest_sites/puzzle_quiz)」ページに、以下のWebサービスを追加。

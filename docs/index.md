@@ -155,14 +155,13 @@
 
 === "コマンドラインツール"
 
-    2026-12-18
+    2027-01-01
 
     - 「[ソースコードにバグがないか確認](cli/test_tools)」ページ
-        - [toppoun/atc-rs](https://github.com/toppoun/atc-rs) ![GitHub stars](https://img.shields.io/github/stars/toppoun/atc-rs?style=plastic)
-            - [【2027年版】AtCoderの快適なC++開発環境を構築する ～保存するだけで自動テスト～【VS Code】](https://qiita.com/toppoun/items/e720a5358f46d24667b7)
+        - [AHC-Plaza](https://github.com/taigatappuri/AHC-Plaza) ![GitHub Repo stars](https://img.shields.io/github/stars/taigatappuri/AHC-Plaza?style=plastic)
 
     <div align="center">
-      <img loading="lazy" src="images/cli/atc_rs.gif" alt="demo of atc-rs">
+      <img loading="lazy" src="images/cli/ahc_plaza.png" alt="ahc plaza">
     </div>
 
 === "色変記事"
@@ -220,6 +219,11 @@
 === "アーカイブス"
 
     諸事情により事実上開発・提供が終了した(と思われる)サービス・ツールなどに対して、感謝や敬意を表するため掲載しています。
+
+    2027-01-01
+
+    - MojaCoder
+    - MojaCoder Submission User Colorizer (by AtCoder Rating)
 
     2026-12-20
 
