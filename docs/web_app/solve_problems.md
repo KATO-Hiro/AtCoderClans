@@ -106,16 +106,6 @@ title: 問題を解く
 
 ## 問題を投稿・解答する
 
-- [MojaCoder](https://mojacoder.app/) - 競技プログラミングに関する問題を投稿・解答できるオンラインジャッジシステム。解答で利用できる言語は、Brainfuck、C、C++、C#、Go、Java、Python3、Ruby、Rust、Textなど。
-    - [初めてのコンテストの開き方(MojaCoder)](https://ajinoko33.hatenablog.com/entry/2023/02/18/141240) - 有志によりコンテストの開催方法がまとめられている記事。「[問題を作成・出題する](../../articles/for_writers)」ページや「[問題作成に関する便利ツール](../../cli/tools_for_writers)」ページも併せて参照されたい。
-
-    !!! warning "注意"
-        2026年12月31日サービス終了予定。
-
-    <div align="center">
-      <img loading = "lazy" src="../../images/web_app/mojacoder.png" alt="mojacoder">
-    </div>
-
 - [ShareOJ](https://www.share-oj.net/) - (ベータ版) プログラミングに関する問題を投稿・回答できるオンラインジャッジシステム。また、解説記事の投稿・閲覧も可能。
     - [ShareOJ@競プロ作問サービス](https://x.com/share_oj) - 同サービスの X 公式アカウント。
 
