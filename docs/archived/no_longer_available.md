@@ -50,6 +50,15 @@ title: 開発・提供終了
 
 ### 問題を解く
 
+- [MojaCoder](https://mojacoder.app/) - 競技プログラミングに関する問題を投稿・解答できるオンラインジャッジシステム。解答で利用できる言語は、Brainfuck、C、C++、C#、Go、Java、Python3、Ruby、Rust、Textなど。
+    - [初めてのコンテストの開き方(MojaCoder)](https://ajinoko33.hatenablog.com/entry/2023/02/18/141240) - 有志によりコンテストの開催方法がまとめられている記事。「[問題を作成・出題する](../../articles/for_writers)」ページや「[問題作成に関する便利ツール](../../cli/tools_for_writers)」ページも併せて参照されたい。
+    - 確認した日: 2027/01/01
+    - 理由: 作者がサービスの提供を終了したため。
+
+    <div align="center">
+      <img loading = "lazy" src="../../images/web_app/mojacoder.png" alt="mojacoder">
+    </div>
+
 - [AtCoder Tags](https://atcoder-tags.herokuapp.com/) - 問題のカテゴリーを分類する。ユーザ登録を行えば、問題にふさわしいと思うカテゴリーを投票できる。[AtCoderTags_Helper](https://greasyfork.org/ja/scripts/393121-atcodertags-helper)を導入すると、[AtCoder](https://atcoder.jp/)の「問題」ページからも投票できる。
     - 理由: 記載なし。
 
@@ -446,6 +455,14 @@ title: 開発・提供終了
     </div>
 
 ### 外部サービス
+
+- [MojaCoder Submission User Colorizer (by AtCoder Rating)](https://greasyfork.org/ja/scripts/475500-mojacoder-submission-user-colorizer-by-atcoder-rating) - [MojaCoder](https://mojacoder.app/)のユーザ名を対象として、AtCoderのレーティングに対応した色で表示する。
+    - 確認した日: 2027/01/01
+    - 理由: 対象サービスである[MojaCoder](https://mojacoder.app/)の提供が終了したため。
+
+    <div align="center">
+      <img loading = "lazy" src="../../images/userscript/mojacoder_submission_user_colorizer.png" alt="mojacoder submission user colorizer">
+    </div>
 
 - [AC Problems Ranking Colorizer](https://greasyfork.org/ja/scripts/429485-ac-problems-ranking-colorizer) - [AtCoder Problems](https://kenkoooo.com/atcoder/) のランキングページで、ユーザ名をAtCoderのレーティングに対応した色に変更する。
     - 理由: スクリプトの機能が[AtCoder Problems](https://kenkoooo.com/atcoder/)に取り入れられたため。
