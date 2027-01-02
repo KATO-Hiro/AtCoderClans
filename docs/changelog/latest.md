@@ -4,6 +4,11 @@ title: Change Log
 
 本サイトの更新履歴を掲載しています。
 
+### 2027-01-02
+
+- [#13261](https://github.com/KATO-Hiro/AtCoderClans/pull/13261) - 「[Command Line Tools](../../cli)」の「[ソースコードにバグがないか確認](../../cli/test_tools)」ページに、以下のコマンドラインツールを追加。
+    - [pahcer-web](https://github.com/y-i/pahcer-web) ![GitHub Repo stars](https://img.shields.io/github/stars/y-i/pahcer-web?style=plastic)
+
 ### 2027-01-01
 
 - [#13258](https://github.com/KATO-Hiro/AtCoderClans/pull/13258) - 「[Command Line Tools](../../cli)」の「[ソースコードにバグがないか確認](../../cli/test_tools)」ページに、以下のコマンドラインツールを追加。
