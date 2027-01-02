@@ -155,6 +155,15 @@
 
 === "コマンドラインツール"
 
+    2027-01-02
+
+    - 「[ソースコードにバグがないか確認](cli/test_tools)」ページ
+        - [pahcer-web](https://github.com/y-i/pahcer-web) ![GitHub Repo stars](https://img.shields.io/github/stars/y-i/pahcer-web?style=plastic)
+
+    <div align="center">
+      <img loading="lazy" src="images/cli/pahcer_web.png" alt="pahcer web">
+    </div>
+
     2027-01-01
 
     - 「[ソースコードにバグがないか確認](cli/test_tools)」ページ
