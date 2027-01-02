@@ -73,14 +73,21 @@ title: ソースコードにバグがないか確認
 - [pahcer](https://github.com/terry-u16/pahcer) ![GitHub Repo stars](https://img.shields.io/github/stars/terry-u16/pahcer?style=plastic) - ローカル環境でのテストの並列実行・実行結果の出力・相対スコアの表示・Optunaとの連携などができる。
     - [AHCテストケース実行ツールpahcerの使い方](https://www.terry-u16.net/entry/how-to-use-pahcer) - 作者がイントール方法や使い方（基本・応用・マニアック）を紹介している。
     - [pahcer-studio](https://github.com/yunix-kyopro/pahcer-studio) ![GitHub Repo stars](https://img.shields.io/github/stars/yunix-kyopro/pahcer-studio?style=plastic) - テスト実行と履歴管理に特化したデスクトップアプリ。過去のテスト結果との比較や分析機能もある。
-    - [AHC-Plaza](https://github.com/taigatappuri/AHC-Plaza) ![GitHub Repo stars](https://img.shields.io/github/stars/taigatappuri/AHC-Plaza?style=plastic) - ブラウザでテストを実行・確認するためのGUIツール。公式ジェネレータを使った入力ケースの生成やパラメータのチューニングなども可能。
 
       <div align="center">
         <img loading="lazy" src="../../images/cli/pahcer_studio.png" alt="pahcer studio">
       </div>
 
+    - [AHC-Plaza](https://github.com/taigatappuri/AHC-Plaza) ![GitHub Repo stars](https://img.shields.io/github/stars/taigatappuri/AHC-Plaza?style=plastic) - ブラウザでテストを実行・確認するためのGUIツール。公式ジェネレータを使った入力ケースの生成やパラメータのチューニングなども可能。
+
       <div align="center">
         <img loading="lazy" src="../../images/cli/ahc_plaza.png" alt="ahc plaza">
+      </div>
+
+    - [pahcer-web](https://github.com/y-i/pahcer-web) ![GitHub Repo stars](https://img.shields.io/github/stars/y-i/pahcer-web?style=plastic) - ブラウザでテストを実行・分析するためのツール。
+
+      <div align="center">
+        <img loading="lazy" src="../../images/cli/pahcer_web.png" alt="pahcer web">
       </div>
 
 - [psytester](https://github.com/FakePsyho/psytester) ![GitHub Repo stars](https://img.shields.io/github/stars/FakePsyho/psytester?style=plastic) - マルチスレッドを利用したテストの実行、スコアボードの表示、ユーザ定義のメタデータによるグループ化・フィルタリング、メトリクスに基づいた検索などができる。
